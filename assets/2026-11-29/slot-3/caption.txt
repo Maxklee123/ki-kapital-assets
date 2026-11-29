@@ -1,0 +1,26 @@
+Öffne das am Montag um 9, wenn die erste echte Datei vor dir liegt — dann brauchst du genau diese vier Zeilen.
+
+Du traust dich nicht, echte Arbeit in die KI zu geben. Mit einer Regel musst du das auch nicht.
+
+Heikel ist selten das Tool. Heikel ist der Inhalt: der Kundenname, der Betrag, die Personalnummer. Und weil dir niemand sagt, was rein darf, bleiben nur zwei Wege — alles reinwerfen oder gar nichts. Beides ist schlecht.
+
+Dass die Regeln hinterherhinken, ist kein Einzelfall. Wo Arbeitgeber KI-Kompetenz fördern, arbeiten 44,5 Prozent mit Tools, die der Betrieb nicht bereitgestellt hat — ohne Förderung 21,3 Prozent. Die Nutzung ist schneller als jede Richtlinie.
+
+Also baust du deine eigene. Einmal, in einer Viertelstunde:
+
+1. "Ich arbeite in [Rolle] und bearbeite regelmäßig [Dokumententyp]. Nenne die typischen Angaben darin, die personenbezogen oder vertraulich sind — je mit einem Platzhalter-Vorschlag."
+2. "Schreib dazu eine Suchliste: woran erkenne ich jede Angabe im Text – Format, Schlüsselwort, Muster – damit ich sie in zwei Minuten per Suchfunktion finde?"
+3. "Hier ist mein Text mit Platzhaltern. Aufgabe: [...]. Frag nach, falls ein Platzhalter inhaltlich nötig wäre."
+4. "Liste am Ende alle Stellen im Ergebnis auf, an denen ich die echten Angaben wieder einsetzen muss."
+
+Zeile 2 ist der Kern. Eine Liste, die du nicht findest, benutzt du nicht — deshalb lässt du dir zu jeder Angabe sagen, woran du sie im Text erkennst. Danach ist Entschärfen eine Suchfunktion, keine Konzentrationsleistung.
+
+Zeile 3 ist der Punkt, an dem die Angst aufhört: Was du reingibst, enthält keine echten Daten mehr. Die Aufgabe bleibt dieselbe.
+
+Einmal gebaut, gilt die Liste für jede Datei, die danach kommt.
+
+Quelle: IW Köln, IW-Kurzbericht Nr. 63/2026, „Schatten-KI“, Engels/Hammermann, 19.09.2026. IW-Beschäftigtenbefragung 2026, Feld März/April 2026, n = 2.793 beruflich KI-Nutzende.
+
+Einordnung: Selbstauskunft, Querschnitt ohne Nachweis einer Ursache. Ersetzt keine Rechtsberatung und keine Richtlinie deines Betriebs — frag im Zweifel nach, was dort gilt.
+
+#kiimjob #prompt #15minutenvorsprung

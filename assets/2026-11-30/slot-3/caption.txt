@@ -1,0 +1,26 @@
+Öffne das am Montag um 9, wenn der Export wieder vor dir liegt — dann brauchst du genau diese vier Zeilen.
+
+Du kopierst jede Woche dieselben Daten von Hand um. Einmal beschreiben reicht.
+
+22 Prozent der Beschäftigten in Deutschland verbringen mindestens sieben Stunden pro Woche damit, Informationen zwischen Systemen zu verschieben und umzuformatieren. Tief in die Kernsysteme eingebaut ist KI nur bei 21 Prozent — der Rest macht es mit der Hand.
+
+Das Tückische daran: Diesen Weg hat nie jemand aufgeschrieben. Du kennst ihn im Kopf — diese Spalte raus, jene Felder umbenennen, Text drumherum — und jede Woche fällt dir dasselbe wieder neu ein.
+
+Also schreibst du ihn einmal auf. Nicht als Anleitung für dich, sondern als Regel für die KI:
+
+1. "Ich übertrage regelmäßig Daten aus [System A] nach [System B]. Hier die Rohausgabe: [einfügen]. Hier das fertige Ergebnis, so wie es aussehen muss: [einfügen]. Beschreibe die Umbau-Regel dazwischen in einzelnen Schritten."
+2. "Nenne die Fälle, in denen diese Regel scheitert — leere Felder, geänderte Spaltennamen, Sonderzeichen, Datumsformate — und woran ich jeden Fall erkenne."
+3. "Hier ist die Rohausgabe von heute. Wende die Umbau-Regel an und gib ausschließlich das fertige Ergebnis zurück."
+4. "Fasse die Regel in einer Anweisung zusammen, die ich künftig jeder neuen Rohausgabe voranstellen kann."
+
+Zeile 1 ist der Kern: ein Beispiel vorher, ein Beispiel nachher. Daraus liest die KI die Regel ab, die du selbst nie formuliert hast.
+
+Zeile 2 ist der Grund, warum es nächste Woche noch funktioniert. Eine Regel ohne Bruchstellen fällt beim ersten geänderten Spaltennamen auseinander.
+
+Einmal gebaut, gilt sie für jeden Export, der danach kommt.
+
+Quelle: Workday / Harris Poll, „The Copy/Paste Economy“, Feldzeit 2. bis 24. März 2026, n = 6.100 KI-Nutzende weltweit, davon n = 200 in Deutschland.
+
+Einordnung: Anbieterstudie, Selbstauskunft, n = 200 für Deutschland. Ersetzt keine Freigabe deines Betriebs — kläre vorher, welche Daten du eingeben darfst.
+
+#kiimjob #prompt #15minutenvorsprung

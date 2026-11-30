@@ -1,0 +1,21 @@
+Du denkst, die KI spart dir zu wenig Zeit. Die Zeit geht woanders verloren.
+
+Harris Poll hat im März 2026 für Workday 6.100 Beschäftigte befragt, die aktiv mit KI arbeiten — 200 davon in Deutschland. Ein Wert sticht heraus: 22 Prozent verbringen mindestens sieben Stunden pro Woche damit, Informationen zwischen Systemen zu verschieben und umzuformatieren.
+
+Sieben Stunden. Fast ein ganzer Arbeitstag, nur fürs Weiterreichen.
+
+Und jetzt der Teil, der das Bild dreht: Dieselben Leute finden KI gut. 74 Prozent sagen, sie verbessere ihre tägliche Arbeit. Aber nur 49 Prozent sagen, sie brauchten dadurch weniger Zeit. Weltweit sind es 61 Prozent. Genau in dieser Lücke hängt Deutschland.
+
+Der Grund steht in derselben Erhebung: Tief in die Kernsysteme eingebaut ist KI bei 21 Prozent. Bei allen anderen sitzt sie daneben — in einem Browser-Tab. Das Ergebnis ist gut, landet aber erst einmal in der Zwischenablage, und von da an arbeitest du wieder von Hand.
+
+Deshalb fühlt sich der Zeitgewinn kleiner an, als er in jeder Demo aussieht. Er verdampft nicht im Modell. Er verdampft auf dem Weg zurück in deine Programme.
+
+Die gute Nachricht: Diesen Weg kannst du selbst beschreiben, ohne IT und ohne Schnittstelle. Um 14 Uhr steht, wie.
+
+Quelle: Workday / Harris Poll, „The Copy/Paste Economy – Why task-oriented AI is failing the enterprise“. Feldzeit 2. bis 24. März 2026, n = 6.100 Beschäftigte weltweit aus Finanzen, HR, IT und Operations, alle aktiv mit KI, in Betrieben ab 500 Beschäftigten; davon n = 200 aus Deutschland. Gegengeprüft bei IAVCworld (29.06.2026) und BigData-Insider (02.07.2026).
+
+Einordnung: Anbieterstudie — Workday verkauft genau die Kernsysteme, deren Fehlen die Studie beklagt. Alles Selbstauskunft, keine Systemdaten. n = 200 für Deutschland, Fehlerspanne grob plus/minus 7 Prozentpunkte. Befragt wurden nur KI-Nutzende in größeren Betrieben — kein Abbild aller Angestellten. Und es ist ein Querschnitt, keine Wirkrichtung.
+
+Folgen für einen Workflow pro Tag.
+
+#kiimjob #zeitmanagement #15minutenvorsprung

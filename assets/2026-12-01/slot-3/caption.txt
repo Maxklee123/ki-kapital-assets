@@ -1,0 +1,24 @@
+Öffne das am Freitag um 15 Uhr, wenn die Woche ausläuft — dann brauchst du genau diese vier Zeilen.
+
+Du nutzt KI im Job, aber niemand merkt es. Gib den Weg weiter, nicht das Ergebnis.
+
+Nur 21 Prozent der Betriebe, die generative KI nutzen, haben eine schriftliche Leitlinie dafür, nur 27 Prozent bieten eine Schulung an. Die Stelle ist in den meisten Betrieben unbesetzt.
+
+Ein Ergebnis ist morgen vergessen. Ein Weg bleibt. Nimm einen Weg, den du ohnehin schon gehst, und mach daraus eine halbe Seite, die ohne dich funktioniert:
+
+1. "Ich erledige [Aufgabe] mit einer KI. Mein Prompt: [einfügen]. Ein typisches Ergebnis: [einfügen]. Schreibe daraus eine Kurzanleitung für eine Kollegin, die das zum ersten Mal macht: Zweck, Schritte, erwartetes Ergebnis."
+2. "Nenne die drei Stellen, an denen dieses Ergebnis typischerweise falsch ist, und je eine Prüfung in einem Satz, die ohne Fachwissen machbar ist."
+3. "Formuliere zwei Sätze dazu, welche Angaben hier nicht eingegeben werden dürfen und wann ein Mensch entscheiden muss."
+4. "Fasse alles auf eine halbe Seite zusammen — Zweck, Schritte, Prüfpunkte, Grenzen. Keine Fachbegriffe, die eine Berufsanfängerin nicht kennt."
+
+Schritt 2 ist der, der dich ernst nehmen lässt. Wer die Schwachstellen seines eigenen Wegs mitliefert, wirkt nicht wie jemand, der ein Tool entdeckt hat.
+
+Schritt 3 ist der, der verhindert, dass die Sache nach hinten losgeht.
+
+Dann gibst du die halbe Seite weiter — ohne ein Wort über dich selbst. Das Dokument macht die Arbeit.
+
+Quelle: IAB-Kurzbericht 8|2026 (Friedrich/Kagerl, 05.05.2026), IAB-Betriebspanel 2025, Feld 1.7. bis 2.11.2025, rund 15.000 Betriebe.
+
+Einordnung: Arbeitgeberbefragung, Selbstauskunft. Die Werte gelten nur für Betriebe, die KI schon nutzen, und sind rund ein Jahr alt. Kläre vorher, welche Daten du eingeben darfst.
+
+#kiimjob #prompt #15minutenvorsprung

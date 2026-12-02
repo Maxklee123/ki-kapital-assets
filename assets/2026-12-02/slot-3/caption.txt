@@ -1,0 +1,22 @@
+Öffne das morgen um 9, wenn die erste Aufgabe vor dir liegt — dann brauchst du genau diese vier Zeilen.
+
+Du prüfst jedes KI-Ergebnis komplett neu. Zwei Sätze vorher reichen.
+
+Der Grund, warum Prüfen so teuer ist: Du entscheidest erst hinterher, was ein brauchbares Ergebnis gewesen wäre. Also liest du alles — und findest trotzdem nicht die eine Stelle, die erfunden ist. In der EZB-Erhebung vom 27. November ist genau das der häufigste Grund, warum Beschäftigte mit KI keinen Gewinn spüren.
+
+Die vier Zeilen, bevor der erste Prompt rausgeht:
+
+1. "Meine Aufgabe: [beschreiben]. Mein Material: [einfügen]. Sortiere in zwei Listen — (1) was du allein aus diesem Material beantworten kannst, (2) was eine Entscheidung oder eine Angabe braucht, die hier nicht steht."
+2. "Formuliere einen Satz, an dem ich in unter zwei Minuten erkenne, ob dein Ergebnis brauchbar ist — und einen Satz, der benennt, was es sofort unbrauchbar macht."
+3. "Bearbeite nur Liste 1. Markiere jede Aussage, die nicht direkt aus meinem Material stammt, mit [UNGEDECKT] und nenne dahinter, worauf sie sich stützt."
+4. "Fasse Zuschnitt und Abnahme-Satz in eine Anweisung, die ich künftig jeder gleichartigen Aufgabe voranstellen kann."
+
+Zeile 1 ist die, die dich vor dem teuersten Fehler schützt: der Aufgabe, für die dem Modell die Angaben fehlen. Im Feldexperiment mit 758 Beratern war ein richtiges Ergebnis dort 19 Prozentpunkte unwahrscheinlicher als ohne KI.
+
+Zeile 3 ist die, die das Prüfen billig macht. Du liest nicht mehr den ganzen Text, sondern die markierten Stellen.
+
+Quellen: EZB, Consumer Expectations Survey, Blog vom 27.11.2026. Microsoft AI Economy Institute, 30.11.2026, gestützt auf Dell'Acqua u. a., Feldexperiment mit 758 BCG-Beratern, GPT-4.
+
+Einordnung: Selbstauskunft bzw. Laborbedingungen, nicht dein Beruf. Kläre vorher, welche Daten du eingeben darfst.
+
+#kiimjob #prompt #15minutenvorsprung

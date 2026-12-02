@@ -1,0 +1,21 @@
+Du prüfst länger, als die KI dir spart. Das liegt am Zuschnitt.
+
+Die EZB hat am 27. November ausgewertet, wie Beschäftigte im Euroraum KI im Job erleben: 44 Prozent nutzen sie mindestens wöchentlich, 56 Prozent sagen, sie schaffen damit mehr, 47 Prozent sehen bessere Qualität.
+
+Interessanter ist die andere Gruppe. Wer keinen Gewinn sieht, nennt am häufigsten einen einzigen Grund: das Prüfen und Korrigieren der Ergebnisse.
+
+Woran das liegt, zeigt die Analyse des Microsoft AI Economy Institute vom 30. November. Sie stützt sich auf ein Feldexperiment mit 758 Unternehmensberatern. Bei 18 Aufgaben innerhalb der Reichweite des Modells arbeiteten die KI-Nutzer 25,1 Prozent schneller und schafften 12,2 Prozent mehr.
+
+Bei der einen komplexen Aufgabe außerhalb dieser Reichweite kippte es: Dort war ein richtiges Ergebnis 19 Prozentpunkte unwahrscheinlicher als ohne KI. Nicht langsamer. Falscher.
+
+Das Tückische daran: Die Grenze ist unsichtbar. Das Modell sagt dir nicht, wo seine Reichweite endet — es antwortet einfach weiter, im gleichen souveränen Ton. Deshalb merkst du es erst beim Prüfen, und deshalb prüfst du jedes Mal alles.
+
+Die Lösung ist kein besseres Modell. Es sind zwei Sätze, die du vorher schreibst. Um 14 Uhr stehen sie.
+
+Quellen: Europäische Zentralbank, Blogbeitrag vom 27.11.2026 zum Consumer Expectations Survey — rund 19.000 Erwachsene in 11 Euroraum-Ländern, Wellen Juni und August 2026. Microsoft AI Economy Institute, Analyse vom 30.11.2026, gestützt auf das Feldexperiment von Dell’Acqua u. a. mit 758 BCG-Beratern (18 Aufgaben innerhalb der Modellreichweite, eine komplexe außerhalb, GPT-4).
+
+Einordnung: Die EZB-Werte sind Selbstauskunft, niemand hat Produktivität nachgemessen, und es ist ein Querschnitt ohne Wirkrichtung. Die 19 Prozentpunkte stammen aus einem Experiment mit Unternehmensberatern und GPT-4 — nicht aus deinem Beruf und nicht mit heutigen Modellen. Die Größenordnung ist belastbar, die Zahl nicht auf dich übertragbar.
+
+Folgen für einen Workflow pro Tag.
+
+#kiimjob #produktivitaet #15minutenvorsprung

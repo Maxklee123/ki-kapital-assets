@@ -1,0 +1,11 @@
+Die Abnahme-Zeile als fertige Vorlage.
+
+Vier Zeilen, mit denen du vor dem ersten Prompt festlegst, was ein brauchbares Ergebnis ist — und danach nur noch markierte Stellen prüfst statt den ganzen Text.
+
+Die erste Zeile sortiert die Aufgabe in zwei Listen: was aus deinem Material beantwortbar ist, und was eine Entscheidung braucht. Genau dieser Schnitt ist der, an dem KI-Ergebnisse sonst kippen.
+
+Dauert einmal eine Viertelstunde und gilt danach für jede gleichartige Aufgabe.
+
+Schreib mir ABNAHME als DM, dann schicke ich sie dir.
+
+#kiimjob #prompt #15minutenvorsprung

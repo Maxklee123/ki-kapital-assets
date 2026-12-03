@@ -1,0 +1,24 @@
+Öffne das an dem Tag, an dem du hörst: „Die Stelle besetzen wir erst mal nicht nach." — dann brauchst du genau diese vier Zeilen.
+
+Dein Job wird nicht gestrichen. Der Stuhl neben dir bleibt leer.
+
+So sieht Abbau heute aus: Wo KI dabei mitspielte, lief er bei 38 Prozent der Betriebe nur über einen Einstellungsstopp, bei 28 Prozent nur über Entlassungen, bei 31 Prozent über beides. Niemand wird entlassen, niemand beschwert sich — und die Aufgaben der unbesetzten Stelle landen bei dir. Ohne Ansage, ohne Titel, ohne mehr Zeit.
+
+Der Fehler an dieser Stelle ist, es einfach zu schlucken. Du arbeitest mehr, es fällt niemandem auf, und in sechs Monaten ist es dein normales Pensum.
+
+Die vier Zeilen, einmal in einer Viertelstunde:
+
+1. "Seit [Zeitpunkt] erledige ich zusätzlich: [Aufgaben]. Meine eigentliche Rolle: [Rolle]. Sortiere die Zusatzaufgaben in drei Gruppen — (1) was eine KI mit meiner Anleitung fast allein erledigt, (2) was meine Entscheidung braucht, (3) was wegfallen kann, ohne dass es jemandem auffällt."
+2. "Baue mir für jede Aufgabe aus Gruppe 1 eine Anweisung, die ich ab morgen benutze — und dazu je eine Prüfung in einem Satz, die ohne Fachwissen machbar ist."
+3. "Schreib zu Gruppe 2 je einen Satz: welche Entscheidung dort an mir hängt und was ohne sie schiefgeht."
+4. "Fasse alles in fünf Zeilen an meine Führung: was ich übernommen habe, was ich automatisiert habe, was an meiner Entscheidung hängt, was ich streichen würde. Sachlich, keine Beschwerde."
+
+Schritt 3 ist der eigentliche Hebel. Die OECD-Zahlen zeigen, dass es die austauschbar aussehende Arbeit trifft — Gruppe 2 ist das Gegenteil davon, und sie steht sonst nirgends geschrieben.
+
+Schritt 4 macht aus Mehrarbeit eine Leistung, die jemand kennt.
+
+Quelle: OECD, „The employment impact of AI", 01.12.2026, über 8.000 Arbeitgeber in 13 Ländern.
+
+Einordnung: Arbeitgeber-Selbstauskunft, 13 Länder, Rückblick auf ein Jahr. Kläre vorher, welche Angaben du eingeben darfst.
+
+#kiimjob #prompt #15minutenvorsprung

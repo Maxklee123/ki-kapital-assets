@@ -1,0 +1,24 @@
+Öffne das am Montag um 9, wenn du mit der Mitschrift von Freitag dasitzt — dann brauchst du genau diese vier Zeilen.
+
+Du schreibst Protokolle, die niemand liest. Weil darin alles gleich wichtig aussieht.
+
+Der Denkfehler steckt im Wort „zusammenfassen". Eine Zusammenfassung macht aus 40 Minuten Gerede zehn Zeilen Gerede. Brauchbar wird ein Protokoll erst, wenn Entscheidung, Zusage und offener Punkt getrennt dastehen — mit Namen und Datum.
+
+Die vier Zeilen, einmal in einer Viertelstunde:
+
+1. Rohmaterial: „Hier ist meine Mitschrift von [Termin]. Gib ausschließlich wieder, was darin steht — ergänze nichts."
+2. Trennen: „Sortiere in vier Listen: Entscheidungen, Zusagen (wer — was — bis wann), offene Punkte, reine Information."
+3. Lücken zeigen: „Markiere jede Zusage ohne Namen oder Datum mit OFFEN. Rate nichts dazu."
+4. Versenden: „Schreib fünf Zeilen Mail: Entscheidungen, meine Zusagen, was ich von wem brauche, bis wann."
+
+Schritt 3 ist der eigentliche Hebel. Jedes Protokoll, das du je bekommen hast, war voll von Zusagen ohne Namen — und genau die fallen später auf den zurück, der im Raum war. Die KI soll diese Lücken nicht glattbügeln, sondern anzeigen.
+
+Schritt 4 entscheidet, ob es jemand liest. Fünf Zeilen gehen durch, acht Absätze nicht.
+
+Und nebenbei: Wer nach jedem Termin binnen einer Viertelstunde eine saubere Entscheidungsliste verschickt, ist der, an den man sich erinnert. Das ist kein Tool-Trick, das ist Sichtbarkeit.
+
+Quelle: Bitkom Research im Auftrag des Digitalverbands Bitkom, 01.12.2026, 603 Unternehmen ab 20 Beschäftigten, Kalenderwoche 31 bis 38 / 2026.
+
+Einordnung: Unternehmensbefragung, nicht Beschäftigtenbefragung. Kläre vorher, welche Inhalte du in ein KI-Werkzeug eingeben darfst — bei Personal- und Vertragsthemen gilt das besonders.
+
+#kiimjob #prompt #15minutenvorsprung

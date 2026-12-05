@@ -1,0 +1,21 @@
+Öffne das am Freitag um 16 Uhr – dann sitzt du vor dem leeren Feld und brauchst genau diese vier Schritte.
+
+Du nutzt KI längst. Nur weiß es keiner.
+
+Dein Chef sieht das Ergebnis, nicht die Methode. Und bezahlt wird laut PwC (Global AI Jobs Barometer 2026, über 1 Mrd. Stellenanzeigen) nicht das Können, sondern das nachweisbare Können: 62 % Aufschlag auf Stellen, die es verlangen.
+
+Die Beweis-Zeile. 15 Minuten, einmal pro Woche:
+
+1. Eine Aufgabe nennen, bei der KI dir diese Woche Zeit gespart hat
+2. Minuten dazuschreiben: vorher und nachher
+3. Ein Satz daraus: Aufgabe + Zeit + Ergebnis
+4. Diesen Satz ins Status-Update – nicht ins Gespräch über KI
+
+Prompt zum Kopieren:
+"Ich habe diese Woche [Aufgabe] mit KI gelöst. Vorher brauchte ich dafür [X] Minuten, jetzt [Y]. Formuliere daraus einen sachlichen Satz für mein Status-Update an meine Führungskraft: Ergebnis zuerst, Zeitgewinn als Nebensatz, kein Wort über das Tool. Maximal 25 Wörter."
+
+Der Satz landet im Protokoll. Das Protokoll landet im Jahresgespräch. So wird aus Können ein Nachweis.
+
+Quelle: PwC Global AI Jobs Barometer 2026.
+
+#kiimjob #prompts #künstlicheintelligenz #karriere #jahresgespräch #angestellte #produktivität #unersetzbar

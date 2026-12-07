@@ -1,21 +1,22 @@
-Öffne das morgen um 9 – wenn das erste Meeting vorbei ist und das leere Protokoll vor dir liegt.
+Öffne das heute um 16 – wenn du den Statusbericht anfängst und die KI zum dritten Mal daneben liegt.
 
-Zwei Stunden Meeting-Nacharbeit auf fünf Minuten. Der Hebel ist die Reihenfolge, nicht das Tool.
+2,17 Stunden spart KI pro Woche. 1,81 Stunden gehen für Prompten und Prüfen zurück. Netto bleiben 22 Minuten.
 
-So läuft es:
-1. Transkript oder Stichpunkte komplett in die KI geben.
-2. In drei Blöcke teilen lassen: Beschlüsse, Aufgaben mit Name und Frist, offene Fragen.
-3. Einmal prüfen – Namen, Fristen, markierte Unklarheiten. Ein Durchgang, nicht drei.
-4. Erst danach verschicken und Aufgaben anlegen.
+Diese Schleife entsteht, weil die KI nie nachfragt. Sie liefert lieber etwas Falsches als eine Frage. Also dreh die Reihenfolge:
+
+1. Aufgabe und Leser in einem Satz nennen, Material anhängen.
+2. Das Ergebnis ausdrücklich noch nicht anfordern.
+3. Die drei Rückfragen in zwei Minuten beantworten – Stichpunkte reichen.
+4. Erst dann schreiben lassen. Und nur einmal prüfen.
 
 Der Prompt zum Kopieren:
-„Teile das Protokoll in drei Blöcke: Beschlüsse, Aufgaben mit Name und Frist, offene Fragen. Markiere jede Stelle, die im Text nicht eindeutig steht."
+„Bevor du schreibst: stelle mir die drei Fragen, deren Antworten dein Ergebnis am stärksten verändern. Schreibe nichts, bis ich geantwortet habe."
 
-Der markierte Teil ist das Entscheidende: die KI zeigt dir, wo sie geraten hat. Genau dort prüfst du – und nur dort.
+Zwei Minuten vorher sparen dir drei Korrekturrunden hinterher.
 
-Sicher dir das für morgen 9:00.
+Sicher dir das für heute, 16 Uhr.
 
-Quelle: Praxistest agorum Software, vier Teilnehmer, 22 erzeugte Aufgaben, August 2026. Einzelfall eines Anbieters – der Ablauf funktioniert aber mit jedem KI-Chat.
+Quelle: YouGov für Notion, 2.067 Beschäftigte im deutschen Privatsektor, Befragung Juni 2026.
 
 Der 15-Minuten-Vorsprung
 #KIimJob #Arbeitsalltag #Produktivität

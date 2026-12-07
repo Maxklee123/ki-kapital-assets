@@ -1,0 +1,21 @@
+Öffne das morgen um 9 – wenn das erste Meeting vorbei ist und das leere Protokoll vor dir liegt.
+
+Zwei Stunden Meeting-Nacharbeit auf fünf Minuten. Der Hebel ist die Reihenfolge, nicht das Tool.
+
+So läuft es:
+1. Transkript oder Stichpunkte komplett in die KI geben.
+2. In drei Blöcke teilen lassen: Beschlüsse, Aufgaben mit Name und Frist, offene Fragen.
+3. Einmal prüfen – Namen, Fristen, markierte Unklarheiten. Ein Durchgang, nicht drei.
+4. Erst danach verschicken und Aufgaben anlegen.
+
+Der Prompt zum Kopieren:
+„Teile das Protokoll in drei Blöcke: Beschlüsse, Aufgaben mit Name und Frist, offene Fragen. Markiere jede Stelle, die im Text nicht eindeutig steht."
+
+Der markierte Teil ist das Entscheidende: die KI zeigt dir, wo sie geraten hat. Genau dort prüfst du – und nur dort.
+
+Sicher dir das für morgen 9:00.
+
+Quelle: Praxistest agorum Software, vier Teilnehmer, 22 erzeugte Aufgaben, August 2026. Einzelfall eines Anbieters – der Ablauf funktioniert aber mit jedem KI-Chat.
+
+Der 15-Minuten-Vorsprung
+#KIimJob #Arbeitsalltag #Produktivität

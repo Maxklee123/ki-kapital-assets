@@ -1,8 +1,8 @@
 Schreib STACK in die DM.
 
-Du bekommst die Protokoll-Vorlage von heute als Text zum Kopieren – die drei Blöcke (Beschlüsse, Aufgaben, offene Fragen) plus die Markier-Regel, die dir zeigt, wo die KI geraten hat.
+Du bekommst die Rückfrage-Regel von heute als Text zum Kopieren: der eine Satz, der die KI dazu bringt, erst zu fragen und dann zu schreiben.
 
-Kein Tech-Wissen nötig. Einfügen, abschicken, einmal prüfen.
+Kein Tech-Wissen nötig. Einfügen, drei Fragen beantworten, einmal prüfen.
 
 Der 15-Minuten-Vorsprung
 #KIimJob #Arbeitsalltag #Produktivität

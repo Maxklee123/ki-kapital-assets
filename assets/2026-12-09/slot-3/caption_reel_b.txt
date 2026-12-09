@@ -1,0 +1,26 @@
+Öffne das morgen um 9 — wenn die Aufgabe wieder auf dem Tisch liegt, die du nie abgibst.
+
+Du würdest deine wichtigste Aufgabe nie an eine KI geben. Nicht weil sie zu komplex ist, sondern weil sie nur in deinem Kopf steht.
+
+26 von 100 Beschäftigten sagen, KI nimmt ihnen Routinearbeit ab. Unter Hochschulabsolventen 37, nach einer Lehre 16. Dieselben Werkzeuge, anderes Ergebnis — weil in manchen Jobs die Arbeit ohnehin als Text anfällt.
+
+Für alle anderen gibt es den Übergabe-Zettel. 15 Minuten, einmal pro Aufgabe:
+
+1. Die Aufgabe, die du nie abgibst. Schreib auf, was bei dir ankommt — Mail, Liste, Formular.
+2. Dann, was am Ende rauskommen muss. Ein Satz. Und für wen.
+3. Dann die Regel, die du im Kopf hast und nie ausgesprochen hast.
+4. Alle drei als einen Block einfügen — erst Entwurf, dann Rückfragen.
+
+Schritt 3 ist der Kern. Fast jedes unbrauchbare KI-Ergebnis scheitert nicht am Werkzeug, sondern an der Regel, die nie jemand aufgeschrieben hat.
+
+Der Prompt zum Kopieren:
+„Das kommt bei mir an: [Input]. Das muss am Ende rauskommen: [Ergebnis, für wen]. Das ist die Regel, die ich dabei im Kopf anwende: [Regel]. Mach den ersten Entwurf — und nenne danach die Fragen, die du mir stellen müsstest, um ihn richtig zu machen."
+
+Sicher dir das für morgen, 9 Uhr.
+
+Einordnung: Selbsteinschätzung, nicht gemessen; die Unterschiede zwischen Berufs- und Bildungsgruppen sind Zusammenhänge, keine Ursachen.
+
+Quelle: HDI Berufe-Studie 2026, YouGov Deutschland, n = 3.844 Erwerbstätige, Feldzeit 10.06.–03.07.2026.
+
+Der 15-Minuten-Vorsprung
+#KIimJob #Arbeitsalltag #Produktivität

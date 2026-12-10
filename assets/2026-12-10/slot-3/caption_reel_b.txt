@@ -1,0 +1,26 @@
+Öffne das am Montag um 9 — wenn die Woche vor dir liegt und du nicht weißt, wo du anfangen sollst.
+
+Du weißt nicht, welche deiner Aufgaben KI überhaupt berührt. Also wartest du ab.
+
+Das IAB rechnet damit, dass über 15 Jahre rund 800.000 Arbeitsplätze wegfallen könnten — und etwa genauso viele neu entstehen. Umgebaut werden Tätigkeiten, nicht Stellen.
+
+Deshalb brauchst du eine Liste, keine Panik. Der Betroffenheits-Check, 15 Minuten, einmal im Jahr:
+
+1. Schreib die acht Tätigkeiten auf, die deine Woche füllen. Stichworte reichen.
+2. Markiere die, bei denen am Ende Text, Tabelle oder Folie steht.
+3. Nimm davon die, die am meisten Zeit frisst — nicht die einfachste.
+4. Nur diese eine übergeben: erst Entwurf, dann deine Prüfpunkte.
+
+Schritt 3 ist der, an dem die meisten scheitern. Man übergibt die einfachste Aufgabe, spart zwölf Minuten und hält KI danach für überschätzt.
+
+Der Prompt zum Kopieren:
+„Das sind die acht Tätigkeiten meiner Arbeitswoche: [Liste]. Sag mir, bei welchen am Ende Text, Tabelle oder Folie herauskommt — und welche davon am meisten Zeit kostet. Baue für genau diese einen ersten Entwurf und nenne danach die drei Punkte, die ich fachlich prüfen muss."
+
+Sicher dir das für Montag, 9 Uhr.
+
+Einordnung: Die 800.000 sind eine Modellrechnung gegen ein Referenzszenario, keine Prognose. Sie sagt nichts darüber, welche Stelle wann betroffen ist — nur, dass der Saldo nahe null liegt.
+
+Quelle: IAB-Politikbrief November 2026, Modellrechnung über 15 Jahre; IAB-Pressemitteilung vom 13.10.2026.
+
+Der 15-Minuten-Vorsprung
+#KIimJob #Arbeitsalltag #Produktivität

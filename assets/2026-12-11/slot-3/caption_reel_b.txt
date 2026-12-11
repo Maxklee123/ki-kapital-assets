@@ -1,0 +1,28 @@
+Öffne das am Montag um 9 — wenn die erste wiederkehrende Aufgabe der Woche vor dir liegt.
+
+Du öffnest KI und überlegst erst mal, was du eigentlich fragen wolltest. Genau das trennt „nebenher“ von „eingebaut“.
+
+87 % der Beschäftigten in Deutschland nutzen KI bei der Arbeit, weltweit sind es 74. Trotzdem bringt gute Einbettung hier nur 7 % mehr gesparte Zeit pro Tag — weltweit sind es 20 %.
+
+Eingebaut heißt nicht „öfter benutzen“. Es heißt: fester Auslöser, fester Input, fester Prüfschritt. Drei Festlegungen, die du einmal triffst und danach nie wieder.
+
+Der Einbau-Check, 15 Minuten, einmal pro Aufgabe:
+
+1. Nimm die eine Aufgabe, die jede Woche wiederkommt — Statusmail, Protokoll, Auswertung.
+2. Schreib den Auslöser auf: Was genau liegt vor dir, wenn sie beginnt?
+3. Lege den Input fest: immer dieselbe Quelle, nie frei getippt.
+4. Definiere zwei Prüfpunkte am Ende. Erst danach geht es raus.
+
+Schritt 2 ist der, den fast alle überspringen. Ohne festen Auslöser bleibt KI ein Werkzeug, an das man sich erinnern muss — und daran erinnert man sich an vollen Tagen nicht.
+
+Der Prompt zum Kopieren:
+„Meine wiederkehrende Aufgabe: [Aufgabe]. Auslöser: [was vorliegt]. Input: [immer diese Quelle]. Baue den Entwurf immer in dieser Struktur: [Struktur]. Nenne danach die zwei Punkte, die ich fachlich prüfen muss.“
+
+Sicher dir das für Montag, 9 Uhr.
+
+Einordnung: Die 20 % sind eine Selbstauskunft aus einer Befragung, kein gemessener Zeitwert. Dass Deutschland mit der höchsten Nutzung den kleinsten Vorsprung hat, ist der eigentliche Befund — hier fehlt nicht das Tool, hier fehlt der Ablauf.
+
+Quelle: Adecco Group, Global Workforce of the Future 2026, veröffentlicht 19.11.2026; 40.500 Beschäftigte in 36 Ländern, Feldzeit Juni/Juli 2026, davon 2.042 in Deutschland.
+
+Der 15-Minuten-Vorsprung
+#KIimJob #Arbeitsalltag #Produktivität

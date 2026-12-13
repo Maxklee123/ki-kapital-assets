@@ -1,0 +1,26 @@
+Öffne das morgen früh um 9 — bevor die Woche dich hat und die Liste wieder ausfällt.
+
+Du wirst bald die Arbeit von anderthalb Leuten machen. Nicht als Strafe, sondern weil niemand nachkommt.
+
+47 % der Arbeitgeber sagen: Wo KI Stellen kostet, trifft es die Berufsanfänger zuerst. Deren Aufgaben verschwinden dadurch nicht — sie werden verteilt. Und verteilt wird nach Bauchgefühl, außer jemand legt vorher eine Liste vor.
+
+Die Lücken-Liste, 15 Minuten, einmal im Quartal:
+
+1. Schreib deine 10 wiederkehrenden Wochenaufgaben auf — mit Minuten.
+2. Markier die, die reine Textarbeit sind: zusammenfassen, formulieren, umformatieren.
+3. Nimm die teuerste davon und bau dir eine Vorlage, die jede Woche wieder passt.
+4. Sag im Jour fixe einen Satz dazu: Aufgabe, vorher, nachher.
+
+Schritt 4 ist der, den alle auslassen. Ohne ihn weiß niemand, dass die Lücke bei dir schon zu ist — und die Arbeit wird trotzdem woandershin verteilt.
+
+Der Prompt zum Kopieren:
+„Hier sind meine 10 wiederkehrenden Wochenaufgaben mit Zeitaufwand: [Liste]. Sortiere sie danach, wie viel Zeit ich pro Woche spare, wenn ich sie mit einer festen Vorlage erledige. Baue mir für die obersten drei je eine wiederverwendbare Vorlage mit Platzhaltern."
+
+Sicher dir das für morgen, 9 Uhr.
+
+Einordnung: Selbstauskünfte von Arbeitgebern, keine gezählten Stellen; die 47 % beziehen sich auf die Firmen, die eine KI-bedingte Kürzung gemeldet haben, nicht auf alle Arbeitgeber.
+
+Quelle: OECD, „The employment impact of AI“, veröffentlicht am 1. Dezember 2026; Grundlage sind die 2026 OECD AI Surveys of Employers and Workers mit über 8.000 Arbeitgebern und über 22.000 Beschäftigten in 14 Ländern, Deutschland darunter.
+
+Der 15-Minuten-Vorsprung
+#KIimJob #Arbeitsalltag #Karriere

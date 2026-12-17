@@ -2,13 +2,13 @@
 
 Du nutzt KI, um dieselbe Arbeit schneller zu machen. Bezahlt wird die Arbeit, die vorher nicht ging.
 
-Zwei Stunden früher fertig sieht für alle anderen aus wie vorher, nur leiser. Niemand im Haus merkt, dass du schneller geworden bist. Gemerkt wird nur, was vorher gar nicht stattgefunden hat.
+Zwei Stunden früher fertig sieht für alle anderen aus wie vorher, nur leiser. Gemerkt wird nur, was vorher gar nicht stattgefunden hat.
 
-Die Zahl dahinter: In den Firmen mit den höchsten KI-Ausgaben pro Kopf wuchs die Belegschaft in 24 Monaten um 10,2 Prozent, bei den Berufseinsteigern um 12 Prozent. 21.559 US-Firmen, fünf Jahre Daten. KI hat dort nicht Arbeit ersetzt — sie hat mehr Arbeit machbar gemacht.
+Die Zahl dahinter: In den Firmen mit den höchsten KI-Ausgaben pro Kopf wuchs die Belegschaft in 24 Monaten um 10,2 Prozent, bei den Berufseinsteigern um 12 Prozent. KI hat dort nicht Arbeit ersetzt — sie hat mehr Arbeit machbar gemacht.
 
 Auf deiner Ebene heißt das: Such nicht die Aufgabe, die du am schnellsten erledigen kannst. Such die, die du abgesagt hast.
 
-Jeder hat so ein Vorhaben. Die Auswertung, die niemand macht. Das Thema, das du hättest übernehmen können. Es ist nicht am Können gescheitert, sondern an der Kapazität — und genau da setzt du an.
+Jeder hat so ein Vorhaben: die Auswertung, die niemand macht. Das Thema, das du hättest übernehmen können. Nicht am Können gescheitert, sondern an der Kapazität.
 
 Der Kapazitäts-Satz, vier Schritte:
 
@@ -22,6 +22,6 @@ Der Kapazitäts-Satz, vier Schritte:
 
 Schritt 4 ist der, den die meisten weglassen. Ohne ihn bleibt der Vorsprung in deinem Kopf.
 
-Quelle: Ramp Economics Lab und Revelio Labs, „A New Look at AI’s Impact on Jobs: Firm-Level AI Spending and Workforce Adjustment“ (Kharazian, Simon, Stevens), Juni 2026, SSRN 7024799. 21.559 US-Firmen, monatlich von Januar 2021 bis Februar 2026; Kartenzahlungen an KI-Anbieter verknüpft mit monatlichen Belegschaftsdaten.
+Quelle: Ramp Economics Lab und Revelio Labs, „A New Look at AI’s Impact on Jobs“ (Kharazian, Simon, Stevens), Juni 2026, SSRN 7024799. 21.559 US-Firmen, Januar 2021 bis Februar 2026; Kartenzahlungen an KI-Anbieter verknüpft mit Belegschaftsdaten.
 
 #kiimjob #prompt #15minutenvorsprung

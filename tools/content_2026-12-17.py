@@ -123,16 +123,14 @@ STORY_5 = ("dm", {"kick": "VORLAGE PER DM",
                   "cta": "SCHREIB MIR KAPAZITAET"})
 
 # ---------------------------------------------------------------- CAPTIONS
-Q = ("Quelle: Ramp Economics Lab und Revelio Labs, „A New Look at AI’s Impact on Jobs: "
-     "Firm-Level AI Spending and Workforce Adjustment“ (Kharazian, Simon, Stevens), Juni 2026, "
-     "SSRN 7024799. 21.559 US-Firmen, monatlich von Januar 2021 bis Februar 2026; "
-     "Kartenzahlungen an KI-Anbieter verknüpft mit monatlichen Belegschaftsdaten.")
+Q = ("Quelle: Ramp Economics Lab und Revelio Labs, „A New Look at AI’s Impact on Jobs“ "
+     "(Kharazian, Simon, Stevens), Juni 2026, SSRN 7024799. 21.559 US-Firmen, Januar 2021 "
+     "bis Februar 2026; Kartenzahlungen an KI-Anbieter verknüpft mit Belegschaftsdaten.")
 
 E = ("Einordnung: US-Daten aus dem Ramp-Kundenstamm — tech-lastig und ausdrücklich nicht "
-     "repräsentativ. Die Firmen, die KI einführten, wuchsen schon vorher schneller als die "
-     "anderen; das ist ein Zusammenhang, keine bewiesene Ursache. Beobachtet wurden nur die "
-     "ersten 24 Monate, und die Autoren schließen Umschichtung innerhalb der Firmen auf längere "
-     "Sicht ausdrücklich nicht aus. Die Zuwächse liegen vor allem im Informationssektor.")
+     "repräsentativ. Die Firmen, die KI einführten, wuchsen schon vorher schneller; das ist "
+     "ein Zusammenhang, keine bewiesene Ursache. Beobachtet wurden nur die ersten 24 Monate, "
+     "und Umschichtung innerhalb der Firmen schließen die Autoren langfristig nicht aus.")
 
 TAGS_A = "#kiimjob #jobangst #15minutenvorsprung"
 TAGS_B = "#kiimjob #prompt #15minutenvorsprung"
@@ -164,8 +162,6 @@ Und jetzt der Teil, der das Bild dreht: Ausgerechnet die Einsteiger-Stellen legt
 
 Die Gegenprobe steht in derselben Auswertung: Firmen, die nur wenig für KI ausgaben, zeigten keinen messbaren Zuwachs. Es wächst dort, wo das Geld hinfließt.
 
-Was ich daraus nicht lese: dass KI Stellen schafft. Diese Firmen wuchsen schon vorher schneller — ein Zusammenhang, kein Beweis.
-
 Was ich daraus lese: In den Häusern, die am meisten auf KI setzen, ist die Belegschaft nicht geschrumpft. KI hat dort offenbar nicht Arbeit ersetzt, sondern mehr Arbeit machbar gemacht.
 
 Und genau daran hängt dein Teil. Um 14 Uhr steht, wie du das für dich nutzt.
@@ -180,13 +176,13 @@ CAP_3 = """Öffne das am Montag um 9 — wenn die Runde fragt, wer was übernimm
 
 Du nutzt KI, um dieselbe Arbeit schneller zu machen. Bezahlt wird die Arbeit, die vorher nicht ging.
 
-Zwei Stunden früher fertig sieht für alle anderen aus wie vorher, nur leiser. Niemand im Haus merkt, dass du schneller geworden bist. Gemerkt wird nur, was vorher gar nicht stattgefunden hat.
+Zwei Stunden früher fertig sieht für alle anderen aus wie vorher, nur leiser. Gemerkt wird nur, was vorher gar nicht stattgefunden hat.
 
-Die Zahl dahinter: In den Firmen mit den höchsten KI-Ausgaben pro Kopf wuchs die Belegschaft in 24 Monaten um 10,2 Prozent, bei den Berufseinsteigern um 12 Prozent. 21.559 US-Firmen, fünf Jahre Daten. KI hat dort nicht Arbeit ersetzt — sie hat mehr Arbeit machbar gemacht.
+Die Zahl dahinter: In den Firmen mit den höchsten KI-Ausgaben pro Kopf wuchs die Belegschaft in 24 Monaten um 10,2 Prozent, bei den Berufseinsteigern um 12 Prozent. KI hat dort nicht Arbeit ersetzt — sie hat mehr Arbeit machbar gemacht.
 
 Auf deiner Ebene heißt das: Such nicht die Aufgabe, die du am schnellsten erledigen kannst. Such die, die du abgesagt hast.
 
-Jeder hat so ein Vorhaben. Die Auswertung, die niemand macht. Das Thema, das du hättest übernehmen können. Es ist nicht am Können gescheitert, sondern an der Kapazität — und genau da setzt du an.
+Jeder hat so ein Vorhaben: die Auswertung, die niemand macht. Das Thema, das du hättest übernehmen können. Nicht am Können gescheitert, sondern an der Kapazität.
 
 Der Kapazitäts-Satz, vier Schritte:
 

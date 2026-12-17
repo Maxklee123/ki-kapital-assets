@@ -10,14 +10,12 @@ Und jetzt der Teil, der das Bild dreht: Ausgerechnet die Einsteiger-Stellen legt
 
 Die Gegenprobe steht in derselben Auswertung: Firmen, die nur wenig für KI ausgaben, zeigten keinen messbaren Zuwachs. Es wächst dort, wo das Geld hinfließt.
 
-Was ich daraus nicht lese: dass KI Stellen schafft. Diese Firmen wuchsen schon vorher schneller — ein Zusammenhang, kein Beweis.
-
 Was ich daraus lese: In den Häusern, die am meisten auf KI setzen, ist die Belegschaft nicht geschrumpft. KI hat dort offenbar nicht Arbeit ersetzt, sondern mehr Arbeit machbar gemacht.
 
 Und genau daran hängt dein Teil. Um 14 Uhr steht, wie du das für dich nutzt.
 
-Quelle: Ramp Economics Lab und Revelio Labs, „A New Look at AI’s Impact on Jobs: Firm-Level AI Spending and Workforce Adjustment“ (Kharazian, Simon, Stevens), Juni 2026, SSRN 7024799. 21.559 US-Firmen, monatlich von Januar 2021 bis Februar 2026; Kartenzahlungen an KI-Anbieter verknüpft mit monatlichen Belegschaftsdaten.
+Quelle: Ramp Economics Lab und Revelio Labs, „A New Look at AI’s Impact on Jobs“ (Kharazian, Simon, Stevens), Juni 2026, SSRN 7024799. 21.559 US-Firmen, Januar 2021 bis Februar 2026; Kartenzahlungen an KI-Anbieter verknüpft mit Belegschaftsdaten.
 
-Einordnung: US-Daten aus dem Ramp-Kundenstamm — tech-lastig und ausdrücklich nicht repräsentativ. Die Firmen, die KI einführten, wuchsen schon vorher schneller als die anderen; das ist ein Zusammenhang, keine bewiesene Ursache. Beobachtet wurden nur die ersten 24 Monate, und die Autoren schließen Umschichtung innerhalb der Firmen auf längere Sicht ausdrücklich nicht aus. Die Zuwächse liegen vor allem im Informationssektor.
+Einordnung: US-Daten aus dem Ramp-Kundenstamm — tech-lastig und ausdrücklich nicht repräsentativ. Die Firmen, die KI einführten, wuchsen schon vorher schneller; das ist ein Zusammenhang, keine bewiesene Ursache. Beobachtet wurden nur die ersten 24 Monate, und Umschichtung innerhalb der Firmen schließen die Autoren langfristig nicht aus.
 
 #kiimjob #jobangst #15minutenvorsprung

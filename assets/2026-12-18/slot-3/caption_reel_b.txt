@@ -1,0 +1,25 @@
+Öffne das am Montag um 9 — wenn der erste KI-Entwurf vor dir liegt und du nicht weißt, wo du prüfen sollst.
+
+Du prüfst den KI-Entwurf, indem du ihn ganz liest. Genau das ist die Nacharbeit.
+
+Der Entwurf klingt an jeder Stelle gleich sicher. Also liest du alles, auch die Hälfte, die längst stimmt.
+
+Die Zahl dahinter: 85 Prozent sparen mit KI 1 bis 7 Stunden pro Woche — fast 40 Prozent davon fließt zurück in Fehlerkorrektur, Umschreiben und Nachprüfen. Das Nachprüfen ist der einzige dieser drei Posten, den du selbst steuerst.
+
+Der Trick ist, die Abnahme vor den Entwurf zu ziehen. Wer vorher festlegt, was fertig heißt, und jede Ergänzung markieren lässt, prüft am Ende nur die Markierungen.
+
+Die Abnahme-Zeile, vier Schritte:
+
+1. Abnahme zuerst: „Ich brauche [Ergebnis] für [Empfänger]. Nenn mir die 5 Kriterien, an denen er entscheidet, ob das brauchbar ist. Nur die Liste — noch keinen Text.“
+
+2. Material abgrenzen: „Hier ist mein Material: [einfügen]. Schreib den Entwurf ausschließlich daraus. Alles, was du ergänzen musst, markierst du mit [ANNAHME].“
+
+3. Selbstabnahme: „Prüf deinen eigenen Entwurf gegen die 5 Kriterien. Je Kriterium: erfüllt oder nicht erfüllt — und an welcher Stelle.“
+
+4. Restliste: „Gib mir die kürzeste Liste dessen, was nur ich entscheiden kann: Zahlen, Namen, Zusagen. Höchstens 5 Punkte.“
+
+Schritt 2 ist der, den die meisten weglassen. Ohne die Markierungspflicht liest du wieder alles.
+
+Quelle: Workday, „Beyond Productivity: Measuring the Real Value of AI“, erhoben von Hanover Research im November 2025, veröffentlicht am 14.01.2026. 3.200 Vollzeit-Angestellte in Firmen ab 100 Mio. USD Umsatz, die KI aktiv nutzen; Nordamerika, APAC und EMEA.
+
+#kiimjob #prompt #15minutenvorsprung

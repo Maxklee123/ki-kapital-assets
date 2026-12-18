@@ -1,0 +1,64 @@
+{
+ "1": {
+  "time": "09:00",
+  "format": "Story",
+  "files": [
+   "story1.jpg",
+   "caption_story1.txt"
+  ],
+  "caption": "caption_story1.txt",
+  "caption_chars": 663
+ },
+ "2": {
+  "time": "10:00",
+  "format": "Reel A",
+  "files": [
+   "f1.jpg",
+   "f2.jpg",
+   "f3.jpg",
+   "f4.jpg",
+   "f5.jpg",
+   "f6.jpg",
+   "caption_reel_a.txt",
+   "reel_a.mp4"
+  ],
+  "caption": "caption_reel_a.txt",
+  "caption_chars": 1475
+ },
+ "3": {
+  "time": "14:00",
+  "format": "Reel B",
+  "files": [
+   "f1.jpg",
+   "f2.jpg",
+   "f3.jpg",
+   "f4.jpg",
+   "f5.jpg",
+   "f6.jpg",
+   "caption_reel_b.txt",
+   "reel_b.mp4"
+  ],
+  "caption": "caption_reel_b.txt",
+  "caption_chars": 1722
+ },
+ "4": {
+  "time": "15:00",
+  "format": "Story",
+  "files": [
+   "story2.jpg",
+   "caption_story2.txt"
+  ],
+  "caption": "caption_story2.txt",
+  "caption_chars": 435
+ },
+ "5": {
+  "time": "20:00",
+  "format": "Story",
+  "files": [
+   "story3.jpg",
+   "caption_story3.txt"
+  ],
+  "caption": "caption_story3.txt",
+  "caption_chars": 558
+ }
+}

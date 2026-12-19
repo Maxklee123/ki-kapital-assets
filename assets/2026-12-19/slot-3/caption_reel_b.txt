@@ -1,0 +1,25 @@
+Öffne das am Montag um 9 — wenn der erste KI-Entwurf der Woche vor dir liegt und du ihn sowieso korrigierst.
+
+Du schreibst „KI-Kenntnisse“ in deine Unterlagen. Das prüft niemand nach.
+
+„Ich nutze KI“ sagt inzwischen jeder. Es trennt dich von niemandem und belegt nichts.
+
+Die Zahl dahinter: 74 Prozent achten beim Einstellen auf KI-Fähigkeiten, aber nur 11 Prozent der Firmen messen die vorhandenen überhaupt, und nur 26 Prozent prüfen je, ob jemand KI-Ergebnisse beurteilen kann. Die Lücke dazwischen füllt niemand für dich.
+
+Der Nachweis ist nie das Werkzeug. Es ist die Korrektur: die Stelle, an der du einen KI-Fehler gefunden und daraus eine Regel gemacht hast. Das kann ein Kollege nachlesen, eine Behauptung nicht.
+
+Die Urteils-Notiz, vier Schritte:
+
+1. Fundstelle festhalten: „Ich habe in diesem KI-Entwurf folgende Stelle korrigiert: [einfügen]. Formulier in einem Satz, worin der Fehler bestand — sachlich, ohne Wertung.“
+
+2. Muster suchen: „Hier sind meine letzten fünf Korrekturen: [einfügen]. Welche eine Fehlerart kommt am häufigsten vor? Nur die eine, mit Begründung in zwei Sätzen.“
+
+3. Regel daraus machen: „Mach aus diesem Muster eine Prüfregel in einem Satz, die ein Kollege ohne Vorwissen sofort anwenden kann.“
+
+4. Sichtbar machen, ohne anzugeben: „Formulier zwei Sätze für meinen Wochenbericht: was ich geprüft habe und welche Regel daraus wurde. Kein Eigenlob, nur das Ergebnis.“
+
+Schritt 4 ist der, den die meisten weglassen. Ohne ihn hast du eine gute Notiz, die niemand sieht.
+
+Quelle: Bain & Company, „People & Organization Survey on AI and the Workforce“, Feldzeit August 2026, 610 Führungskräfte in Unternehmen ab 5.000 Mitarbeitern, die KI bereits einsetzen. Veröffentlicht Mitte Dezember 2026.
+
+#kiimjob #prompt #15minutenvorsprung

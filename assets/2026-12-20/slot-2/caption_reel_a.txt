@@ -1,0 +1,19 @@
+Du liest jede KI-Meldung und rechnest sie auf deinen Job hoch. Deine Angst wächst schneller als dein Risiko.
+
+Die New York Fed befragt seit 2013 dieselben Haushalte zu ihren Erwartungen. Sortiert man sie danach, wie stark KI die Aufgaben ihres Berufs übernehmen könnte, zeigt sich ein Abstand, den es vor Ende 2022 nicht gab.
+
+Stand Juni 2026: Stark exponierte Beschäftigte legen 16 Prozentpunkte mehr Wahrscheinlichkeit auf eine steigende Arbeitslosenquote — 53 Prozent mehr als die Vergleichsgruppe. Die Erwartung, selbst entlassen zu werden, liegt 28 Prozent höher.
+
+Und jetzt der Teil, der das Bild dreht: Gemessen liegt die Arbeitslosenquote genau dieser Gruppe rund einen Prozentpunkt NIEDRIGER als die der wenig exponierten — unverändert seit 2022. Auch die Reallöhne beider Gruppen liefen im Gleichschritt.
+
+Gestiegen ist bisher die Erwartung. Nicht die Entlassung.
+
+Das ist keine Entwarnung, sondern eine Verschiebung: Die Energie, die in das Hochrechnen von Schlagzeilen geht, fehlt an der einzigen Stelle, die du beeinflussen kannst — deiner eigenen Abteilung.
+
+Um 14 Uhr steht, wie du in 15 Minuten aus der Sorge drei prüfbare Aussagen machst.
+
+Quelle: New York Fed, „AI Exposure and the Rise of Labor Market Pessimism“, Liberty Street Economics vom 16.12.2026, auf Basis der Survey of Consumer Expectations (Januar 2013 bis Juni 2026). Vergleichszahlen zur gemessenen Arbeitslosigkeit und zu den Reallöhnen: Anthropic Economic Index „Undercurrents“, 16.12.2026, auf Basis von BEA, CES und CPS, BLS-Stand November 2026.
+
+Einordnung: Der Survey misst Erwartungen, nicht Kündigungen — die Autoren lassen ausdrücklich offen, ob die Sorge berechtigt ist, und Befragte bewerten den Arbeitsmarkt insgesamt seit jeher pessimistischer als die eigene Stelle. Beim Berufseinstieg in exponierten Berufen ist die Einstellung tatsächlich schwächer. Und die Gegenzahl stammt von einem KI-Hersteller, der an diesem Befund ein Interesse hat.
+
+#kiimjob #jobangst #15minutenvorsprung

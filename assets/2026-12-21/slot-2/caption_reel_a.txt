@@ -1,0 +1,17 @@
+Du holst dir die KI den ganzen Tag über dazu — zwischendurch, nebenbei. Genau das kostet dich deine Fokuszeit.
+
+Jede einzelne Aufgabe geht mit KI schneller. Das stimmt, und das misst auch jeder. Nur zählt am Abend etwas anderes: wie viel zusammenhängende Zeit du überhaupt noch hattest.
+
+Das ActivTrak Productivity Lab hat genau das gemessen — nicht gefragt, gemessen. In 376 Firmen wurden 10.584 Nutzer je 180 Tage vor und nach der KI-Einführung verglichen. Die tägliche Fokuszeit der KI-Nutzer fällt um 9 Prozent, rund 23 Minuten. Bei den Nicht-Nutzern derselben Firmen: praktisch keine Veränderung.
+
+Und jetzt der Teil, der das Bild dreht: Es ist nicht die KI, die den Fokus frisst. Es ist das zweite Fenster. Sitzt die KI im Programm selbst, sind es 0,6 Fensterwechsel pro Stunde. Sitzt sie in einem eigenen Browser-Tab, 1,7 bis 4,2 — das obere Ende ist mehr als das Vierfache der Rate von Leuten ohne KI.
+
+Derselbe Mensch, dieselbe KI, nur ein anderer Ort.
+
+Um 14 Uhr steht, wie du deine KI-Arbeit eines ganzen Tages in einen einzigen Durchgang legst.
+
+Quellen: ActivTrak Productivity Lab, „2026 State of the Workplace — The Rise of Amplified Work“ (443 Mio. Stunden Arbeitsaktivität, 1.111 Organisationen, 163.638 Beschäftigte, 01.01.2023–31.12.2025; Vorher-Nachher-Teilanalyse: 376 Firmen, 10.584 Nutzer, je 180 Tage). Sowie ActivTrak Productivity Lab, „AI Users’ Work Days Are Up To 90 Minutes Longer Than Non-Users“ vom 29.10.2026 (9.140 Wissensarbeiter in 467 Unternehmen, Verhaltensdaten 01.04.–25.09.2026).
+
+Einordnung: Die Befunde sind korrelativ — ActivTrak schreibt selbst „associated with“ und behauptet keine Ursache. Es kann genauso gut sein, dass ohnehin länger arbeitende Menschen eher zur KI greifen. Die beiden Berichte stammen aus verschiedenen Stichproben und Zeiträumen und sind nicht direkt miteinander verrechenbar; Signifikanztests werden nicht offengelegt. Und der Anbieter verkauft Software zur Arbeitsplatzüberwachung, hat an diesem Befund also ein Interesse. Was bleibt: die größte Messung am tatsächlichen Verhalten statt an Selbstauskunft.
+
+#kiimjob #fokus #15minutenvorsprung

@@ -1,0 +1,21 @@
+Öffne das morgen früh um 9 — bevor du den ersten KI-Tab aufmachst.
+
+Du springst den ganzen Vormittag zwischen Aufgabe und KI-Tab hin und her. Am Abend ist nichts davon wirklich fertig.
+
+Der Grund ist nicht die Zeit im Tab. Es ist der Wiedereinstieg danach. Gemessen an 9.140 Wissensarbeitern: Die ununterbrochene Fokus-Sitzung schrumpft von 48,2 auf 37,8 Minuten, minus 22 Prozent. Entscheidend ist dabei nicht, ob du KI nutzt, sondern wo sie sitzt: eingebettet 0,6 Fensterwechsel pro Stunde, im eigenen Browser-Tab 1,7 bis 4,2.
+
+Der Ein-Block-Lauf, vier Schritte:
+
+1. Sammeln, ohne KI: Schreib untereinander, was du heute von der KI brauchst — alle Aufgaben, roh, unsortiert. Fenster bleibt zu.
+
+2. Einmal übergeben: „Hier sind alle KI-Aufgaben meines Tages: [einfügen]. Sortier sie nach dem Kontext, den du von mir brauchst, und stell mir ALLE Rückfragen auf einmal — jetzt, nicht nacheinander.“
+
+3. Einmal antworten: „Hier meine Antworten auf alle Rückfragen: [einfügen]. Liefere jetzt alle Ergebnisse in einem Durchgang, je mit einer Zeile, woran ich sie prüfen muss.“
+
+4. Fenster zu, dann prüfen: „Markier in allem oben, was du geraten oder angenommen hast — nur das, keine Zusammenfassung.“ Danach schließen. Kein Nachreichen vor morgen.
+
+Schritt 1 ist der, den alle überspringen. Er ist der einzige, der das Fenster zulässt — und damit der einzige, der die 23 Minuten zurückholt.
+
+Quellen: ActivTrak Productivity Lab, „2026 State of the Workplace — The Rise of Amplified Work“ (443 Mio. Stunden Arbeitsaktivität, 1.111 Organisationen, 163.638 Beschäftigte, 01.01.2023–31.12.2025; Vorher-Nachher-Teilanalyse: 376 Firmen, 10.584 Nutzer, je 180 Tage). Sowie ActivTrak Productivity Lab, „AI Users’ Work Days Are Up To 90 Minutes Longer Than Non-Users“ vom 29.10.2026 (9.140 Wissensarbeiter in 467 Unternehmen, Verhaltensdaten 01.04.–25.09.2026).
+
+#kiimjob #prompt #15minutenvorsprung

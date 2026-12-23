@@ -1,0 +1,25 @@
+Öffne das nach deiner nächsten Besprechung — die 30 Minuten danach entscheiden, ob sie etwas wert war.
+
+Du schreibst kein Protokoll, weil es 40 Minuten kostet. Es kostet vier, wenn du deine Kritzeleien einmal richtig übergibst.
+
+40 Prozent der Beschlüsse aus Besprechungen werden nie umgesetzt — bei 94 Prozent KI-Nutzung unter Büroarbeitenden. Nicht weil die Beschlüsse falsch waren. Weil hinterher niemand aufschreibt, wer bis wann was tut.
+
+Der Fehler ist fast immer derselbe: Man lässt zusammenfassen. Eine Zusammenfassung erzählt die Besprechung nach. Du brauchst aber vier Angaben: Beschluss, Name, Datum, offene Frage.
+
+Das Beschluss-Protokoll, vier Zeilen:
+
+1. „Hier sind meine Rohnotizen aus einer Besprechung: [einfügen].“
+
+2. „Zieh daraus NUR Beschlüsse heraus, keine Zusammenfassung. Je Beschluss: Was, wer, bis wann.“
+
+3. „Fehlt ein Name oder ein Datum, schreib ‚offen‘ — nichts erfinden.“
+
+4. „Liste darunter die Fragen, die der Raum nicht geklärt hat.“
+
+Zeile 3 ist der Kern. Eine KI, die Namen und Fristen errät, produziert ein Protokoll, das niemand ernst nimmt — und beim ersten Widerspruch bist du es, der danebensteht.
+
+Zeile 4 ist der Teil, der dich im Raum wertvoll macht. Du schickst keine Nacherzählung, du schickst die offenen Punkte. Das liest auch der, der die Besprechung geleitet hat.
+
+Quelle: AKAD University / Büro-Kaizen GmbH, „Arbeitswelten im Wandel 2026“, 4. Auflage, veröffentlicht am 13.05.2026. Standardisierte Online-Befragung unter 850 Teilnehmenden aus verschiedenen Branchen und Hierarchieebenen, wissenschaftliche Leitung Prof. Dr. Daniel Markgraf (AKAD University). Die 40 Prozent sind eine Selbsteinschätzung der Befragten; ein Erhebungszeitraum wird nicht genannt.
+
+#kiimjob #meetings #15minutenvorsprung

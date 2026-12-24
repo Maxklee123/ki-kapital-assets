@@ -1,0 +1,21 @@
+Öffne das am ersten Arbeitstag — dann entscheidest du, welcher Teil deiner Arbeit 2027 noch dir gehört.
+
+Dein Beruf gilt als KI-nah. Du selbst hast es nie nachgerechnet. Genau diese Lücke gehört im Januar dir.
+
+Denn die Exposition misst, was Sprachmodelle könnten — nicht, was bei euch tatsächlich läuft. Und da ist der Abstand groß: Knapp 25 Prozent der Betriebe in Deutschland nutzen generative KI, 2023 waren es noch 5 Prozent. Ab 200 Beschäftigten sind es 48 Prozent, unter 10 nur 21. Drei von vier Betrieben haben also noch niemanden, der das vorzeigt.
+
+Die Expositions-Liste, vier Schritte:
+
+1. Roh aufschreiben: Alle Aufgaben einer normalen Arbeitswoche untereinander. Unsortiert, auch die kleinen. Ohne KI.
+
+2. Sortieren lassen: „Hier sind meine Aufgaben einer normalen Woche: [einfügen]. Sortier sie in drei Gruppen: (a) KI könnte das heute größtenteils übernehmen, (b) KI arbeitet zu, das Urteil bleibt bei mir, (c) KI trägt kaum etwas bei. Begründe jede Zuordnung in einem Satz.“
+
+3. Gruppe a abräumen: „Nimm die drei häufigsten Aufgaben aus Gruppe a. Schreib mir je einen fertigen Prompt, den ich am ersten Arbeitstag ohne Änderung benutzen kann.“
+
+4. Gruppe b scharf stellen: „Markier in Gruppe b, an welcher Stelle genau mein Urteil den Unterschied macht — ein Satz je Aufgabe, in Worten, die ich meiner Führungskraft sagen kann.“
+
+Schritt 4 ist der, der zählt. Gruppe a spart dir Zeit. Gruppe b ist der Grund, warum du im Januar noch gebraucht wirst — und fast niemand kann sie in einem Satz benennen.
+
+Quellen: Melanie Arntz, Michele Dinelli, Oliver Schlenker (IAB), „KI als Jobkiller für Berufseinsteiger? Entwarnung mit Vorbehalt“, IAB-Forum, 13.10.2026 — monatliche Administrativdaten der Bundesagentur für Arbeit, Januar 2021 bis Dezember 2025, rund 22,3 Mio. sozialversicherungspflichtig Vollzeitbeschäftigte von 20 bis 64 Jahren; KI-Exposition nach Eloundou et al. (2024). Sowie IAB-Betriebspanel, IAB-Kurzbericht 08/2026 (rund 15.000 Betriebe, Stand 2025).
+
+#kiimjob #prompt #15minutenvorsprung

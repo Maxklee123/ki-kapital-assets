@@ -150,9 +150,9 @@ STORY_4 = ("question", {"kick": "EINE FRAGE",
 
 STORY_5 = ("dm", {"kick": "VORLAGE PER DM",
                   "headline": "Die Expositions-Liste",
-                  "keyword": "LISTE",
+                  "keyword": "STAPEL",
                   "body": "Vier Zeilen, die deine Wochenaufgaben in drei Stapel sortieren \u2014 \u00fcbernehmbar, zuarbeitbar, unantastbar. Inklusive der Zeile, mit der du Stapel zwei in Worte bringst, die deine F\u00fchrungskraft versteht.",
-                  "cta": "SCHREIB MIR LISTE"})
+                  "cta": "SCHREIB MIR STAPEL"})
 
 Q = ("Quellen: Melanie Arntz, Michele Dinelli, Oliver Schlenker (IAB), \u201eKI als Jobkiller f\u00fcr "
      "Berufseinsteiger? Entwarnung mit Vorbehalt\u201c, IAB-Forum, 13.10.2026 \u2014 monatliche "
@@ -242,7 +242,7 @@ Wer bei 2 oder 3 steht, ist nicht abgeh\u00e4ngt. Er steht an der Stelle, an der
 
 """ + TAGS_S
 
-CAP_5 = """Schreib mir LISTE und du bekommst die Vorlage in die DM.
+CAP_5 = """Schreib mir STAPEL und du bekommst die Vorlage in die DM.
 
 Vier Zeilen, die deine Wochenaufgaben in drei Stapel sortieren: was KI heute \u00fcbernehmen kann, wo sie zuarbeitet und dein Urteil entscheidet, und wo sie nichts beitr\u00e4gt. Inklusive der Zeile, mit der du Stapel zwei in Worte bringst, die deine F\u00fchrungskraft versteht.
 
@@ -252,7 +252,7 @@ Der Unterschied liegt nicht an den Jahren. Er liegt an dem Teil der Arbeit, den 
 
 Am ersten Arbeitstag im neuen Jahr hast du 15 Minuten daf\u00fcr. Bis dahin hast du die vier Zeilen.
 
-Schreib LISTE.
+Schreib STAPEL.
 
 """ + TAGS_S
 

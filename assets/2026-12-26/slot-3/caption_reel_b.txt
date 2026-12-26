@@ -1,0 +1,23 @@
+Öffne das am Montag um 9, bevor du die erste Aufgabe abgibst, bei der die KI mitgearbeitet hat.
+
+Du lieferst sauber ab und wirst trotzdem schwächer bewertet als der Kollege daneben. Das liegt nicht an deiner Arbeit, sondern an einem Satz, den niemand gesagt hat.
+
+Gemessen wurde: Wo Vorgesetzte KI-Nutzern weniger vertrauten, fielen auch Leistungsbewertung, eingeschätzter Beitrag zur Organisation und Beförderungseignung schlechter aus. Ist KI im Betrieb dagegen ausdrücklich erwünscht, steigt das Vertrauen von 33 auf 47 Prozent — und der Abstand zu Nicht-Nutzern ist nicht mehr nachweisbar.
+
+Die Rahmen-Zeile, vier Schritte:
+
+1. Regel holen, schriftlich: „Ich nutze für [Aufgabe] KI als Zuarbeit. Ist das für dich in Ordnung — und woran soll ich mich dabei halten?“ Kein Flurgespräch, eine Nachricht.
+
+2. Anteil trennen, in der Abgabe: „KI hat [Rohentwurf, Tabelle, Zusammenfassung] geliefert. Geprüft und entschieden habe ich: [die zwei Stellen].“
+
+3. Prüfspur zeigen: Nenne die eine Stelle, die du gegengelesen hast, und woran du sie geprüft hast. Nicht alles — eine. Genau das liefert die KI nämlich nicht mit.
+
+4. Rahmen verankern: Bitte darum, die Antwort aus Schritt 1 einmal im Team sichtbar zu machen, im Protokoll oder im Kanal. Dann gilt sie nicht nur für dich allein.
+
+Schritt 1 ist der, der den Unterschied macht. Die Erlaubnis muss ausgesprochen sein, nicht geahnt.
+
+Wichtig und ehrlich: Dass Offenlegung hilft, wurde nicht geprüft — im Experiment erfuhren die Vorgesetzten von der KI über einen Detektor. Belegt ist der Rahmen, nicht das Geständnis. Deshalb beginnt der Workflow mit der Regel, nicht mit dem Bekenntnis.
+
+Quelle: Samuel Meyers, Roman Briker, Yochanan E. Bigman, „Psychological reactions to subordinates’ LLM use at work“, The Leadership Quarterly, Band 37 (2026), Artikel 102004. Sechs Studien, fünf anreizbasierte Experimente plus eine Feldstudie; berichtete Fallzahlen u. a. 392, 601, 204 und 321 Teilnehmende. Gemessen wurde Vertrauen als Geldentscheidung: Bericht annehmen oder 75 Cent zahlen, um ihn zu prüfen.
+
+#kiimjob #prompt #15minutenvorsprung

@@ -1,0 +1,13 @@
+Weiß dein Chef, dass du mit KI arbeitest?
+
+1 — Ja, ausdrücklich besprochen und erlaubt
+2 — Vermutlich geahnt, aber nie gesagt
+3 — Nein, und das soll auch so bleiben
+
+Tippe die Zahl in die DM. Heute um 20 Uhr schicke ich dir die Vorlage dazu.
+
+Hintergrund: Vorgesetzte nahmen denselben Bericht in 68 Prozent der Fälle an, wenn er ohne KI entstand, und nur in 24 Prozent mit KI. Entscheidend war aber der Rahmen: bei Verbot 19 Prozent Vertrauen, bei Schweigen 33, bei ausdrücklich erwünschter KI 47.
+
+Wer bei 2 steht, sitzt also genau im teuersten Feld — nicht verboten, aber auch nie erlaubt.
+
+#kiimjob #15minutenvorsprung

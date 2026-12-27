@@ -1,0 +1,17 @@
+Du lässt die KI genau das machen, was du eigentlich selbst können willst. Dein ungutes Gefühl dabei stimmt.
+
+Nur nicht aus dem Grund, den du vermutest.
+
+Erfahrene Entwickelnde sollten eine ihnen unbekannte Bibliothek lernen. Per Zufall arbeitete die eine Hälfte mit KI, die andere ohne. Danach dieselbe Prüfung mit 27 Punkten.
+
+Die KI-Gruppe lag 15,4 Prozent zurück: 4,15 Punkte, rund zwei Noten. Am deutlichsten bei der Fehlersuche.
+
+Der Teil, der überrascht: Der Zeitvorsprung war statistisch nicht nachweisbar. Einzelne saßen bis zu 11 Minuten allein am Formulieren der Anfrage. Wer die ganze Arbeit abgab, war in 19,5 statt 23 Minuten fertig — und konnte danach am wenigsten.
+
+Es ist also nicht die KI, die dir das Können nimmt. Es ist eine bestimmte Art, sie zu benutzen. Welche das ist, steht um 14 Uhr — samt dem Satz, der sie umdreht.
+
+Quelle: Judy Hanwen Shen, Alex Tamkin, „How AI Impacts Skill Formation“, arXiv:2601.20245, eingereicht am 28.01.2026, verwendete Fassung v3 vom 23.11.2026. Randomisiertes Experiment mit gut 50 erfahrenen Entwickelnden (25 mit KI, 26 ohne), anschließend dieselbe Prüfung mit 27 Punkten: 15,4 % weniger in der KI-Gruppe (4,15 Punkte, d = 0,738, p = 0,010).
+
+Einordnung: Laborversuch über eine Stunde, eine Aufgabe, ein Quiz als einziges Maß, keine Vergleichsgruppe mit menschlicher Hilfe — über langfristigen Kompetenzaufbau sagt das nichts. Die Teilnehmenden sind Entwickelnde, nicht Büroberufe; übertragbar ist die Mechanik, nicht die Zahl. Die Spannen 65–86 % und 24–39 % stammen aus einer nachträglichen Einteilung des Verhaltens, zeigen also einen Zusammenhang und keinen Beweis. Und die Studie stammt von einem KI-Hersteller — hier gegen das eigene Interesse.
+
+#kiimjob #karriere #15minutenvorsprung

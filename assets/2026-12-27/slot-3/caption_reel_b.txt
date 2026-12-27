@@ -1,0 +1,23 @@
+Öffne das am Montag um 9, bevor du die erste Anfrage an die KI schickst.
+
+Du nimmst das Ergebnis, nickst es ab und schickst es weiter. Verteidigen könntest du es nicht. Genau hier trennt sich, wer dabei etwas lernt — und wer es verlernt.
+
+In derselben Studie gab es KI-Nutzer, die nichts verloren haben. Die Autoren haben sechs Muster unterschieden, wie die Teilnehmenden mit der KI umgingen. Drei kosteten Können, drei nicht: 65 bis 86 Prozent Prüfungsergebnis gegen 24 bis 39. Gleiches Werkzeug, gleiche Aufgabe, gleiche Stunde.
+
+Gemeinsam haben die drei guten Muster nur eines: Sie verlangen eine Erklärung.
+
+Die Erklär-Zeile, vier Schritte:
+
+1. Reihenfolge umdrehen: „Nenn mir zuerst in drei Sätzen die Logik, nach der du das aufbaust — dann erst das Ergebnis.“
+
+2. Erklärung einfordern: „Erklär mir [die Stelle] so, dass ich sie ohne dich im Meeting verteidigen kann — und nenn die Stelle, an der sie falsch sein könnte.“
+
+3. Prüfen lassen, nicht beantworten: „Stell mir drei Rückfragen, die ein kritischer Kollege stellen würde. Beantworte sie nicht.“ Deine Antworten sind der Test.
+
+4. Schlusssatz selbst schreiben: ein Satz, was daraus folgt, in deinen Worten. Kommt er nicht, hast du das Muster mit 24 bis 39 Prozent.
+
+Mehraufwand: ein Satz pro Anfrage. Das Ergebnis bleibt dasselbe — du behältst nur, was du dabei gelernt hättest.
+
+Quelle: Judy Hanwen Shen, Alex Tamkin, „How AI Impacts Skill Formation“, arXiv:2601.20245, eingereicht am 28.01.2026, verwendete Fassung v3 vom 23.11.2026. Randomisiertes Experiment mit gut 50 erfahrenen Entwickelnden (25 mit KI, 26 ohne), anschließend dieselbe Prüfung mit 27 Punkten: 15,4 % weniger in der KI-Gruppe (4,15 Punkte, d = 0,738, p = 0,010).
+
+#kiimjob #prompt #15minutenvorsprung

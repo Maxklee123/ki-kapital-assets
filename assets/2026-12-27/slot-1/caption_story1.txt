@@ -1,0 +1,13 @@
+15,4 Prozent weniger gewusst — nach einer einzigen Stunde mit KI.
+
+Erfahrene Fachleute sollten etwas Neues lernen. Per Zufall bekam die eine Hälfte KI dazu, die andere nicht. Danach dieselbe Prüfung.
+
+Die KI-Gruppe lag 15,4 Prozent zurück. Am größten war der Abstand bei der Fehlersuche — also genau dort, wo man merken muss, dass etwas nicht stimmt.
+
+Und schneller war sie dabei nicht.
+
+Um 10 Uhr steht die ganze Zahl. Um 14 Uhr der eine Satz, mit dem dieser Verlust nicht eintritt.
+
+Quelle: Judy Hanwen Shen, Alex Tamkin, „How AI Impacts Skill Formation“, arXiv:2601.20245, eingereicht am 28.01.2026, verwendete Fassung v3 vom 23.11.2026. Randomisiertes Experiment mit gut 50 erfahrenen Entwickelnden (25 mit KI, 26 ohne), anschließend dieselbe Prüfung mit 27 Punkten: 15,4 % weniger in der KI-Gruppe (4,15 Punkte, d = 0,738, p = 0,010).
+
+#kiimjob #15minutenvorsprung

@@ -1,0 +1,21 @@
+Öffne das an deinem ersten Arbeitstag um 9 — bevor du die erste Mail anklickst.
+
+Drei Wochen Posteingang. Du fängst oben an und arbeitest dich nach unten. Das ist die teuerste Reihenfolge, die es gibt.
+
+Die Studie von heute früh zeigt, warum: Von 160,8 gelesenen Mails pro Woche fielen nur 6,7 weg — die Menge blieb fast gleich. Die E-Mail-Zeit sank trotzdem um 12 Prozent. Gewonnen wurde beim Lesen, nicht beim Weglassen. Beim Beantworten dagegen: kein messbarer Unterschied.
+
+Also baust du genau dort an. Die Lese-Schicht, vier Zeilen über den Stapel:
+
+1. Stapel übergeben: „Hier sind Betreff und erster Absatz von [N] Mails. Sortiere sie in drei Spalten: Ich muss entscheiden / Ich muss es nur wissen / Erledigt sich von selbst.“
+
+2. Zusagen herausziehen: „Nenn jede Stelle, an der jemand in meinem Namen etwas zugesagt hat — wörtlich zitiert, mit Absender. Erfinde keine Fristen und keine Namen.“
+
+3. Reihenfolge erzwingen: „Sortiere Spalte 1 danach, wer am längsten wartet. Nenn zu jedem Eintrag das Datum der ältesten unbeantworteten Mail.“
+
+4. Antworten bleiben bei dir. Genau da hat die KI in der Messung nichts eingespart — und genau da entscheidet sich, ob jemand merkt, dass du zurück bist.
+
+Aufwand: einmal fünf Minuten, bevor du anfängst. Danach arbeitest du eine Liste ab statt einen Stapel.
+
+Quelle: Eleanor Wiske Dillon, Sonia Jaffe, Nicole Immorlica, Christopher T. Stanton, „Shifting Work Patterns with Generative AI“, arXiv:2504.11436, Fassung v4 vom 13.11.2025. Feldexperiment in 66 Großunternehmen mit 7.137 Angestellten (3.684 mit Lizenz), KI-Lizenzen zufällig zugeteilt, Sept. 2023 bis Okt. 2024; ausgewertet wurden die Monate 4 bis 6.
+
+#kiimjob #posteingang #15minutenvorsprung

@@ -1,0 +1,17 @@
+Die KI hat die Inbox verkleinert. Die Meetings blieben, wo sie waren.
+
+66 Firmen, 7.137 Angestellte. Wer eine KI-Lizenz bekam, wurde ausgelost — nur deshalb lässt sich der Unterschied überhaupt zurechnen und nicht bloß behaupten.
+
+Nach sechs Monaten: 1,4 Stunden weniger E-Mail-Zeit pro Woche, also 12 Prozent. Bei denen, die die KI tatsächlich öffneten, rund 2 Stunden — 17 Prozent. Dazu 1,5 Stunden mehr Arbeitszeit ohne offenes Postfach und messbar weniger Arbeit außerhalb der Kernzeit.
+
+Drei Werte bewegten sich nicht: beantwortete Mail-Threads, Zeit in Meetings, fertige Dokumente pro Woche. Kein messbarer Unterschied.
+
+Der Gewinn liegt also vor der ersten Antwort — im Lesen, Sortieren, Einordnen. Wer die KI ans Antworten setzt, sucht die Stunde an einer Stelle, an der sie nie lag.
+
+Um 14 Uhr steht der Workflow dazu: vier Zeilen für den Stapel an deinem ersten Arbeitstag.
+
+Folgen für täglich einen Workflow, der heute Nachmittag funktioniert.
+
+Quelle: Eleanor Wiske Dillon, Sonia Jaffe, Nicole Immorlica, Christopher T. Stanton, „Shifting Work Patterns with Generative AI“, arXiv:2504.11436, Fassung v4 vom 13.11.2025. Feldexperiment in 66 Großunternehmen mit 7.137 Angestellten (3.684 mit Lizenz), KI-Lizenzen zufällig zugeteilt, Sept. 2023 bis Okt. 2024; ausgewertet wurden die Monate 4 bis 6.
+
+#kiimjob #posteingang #15minutenvorsprung

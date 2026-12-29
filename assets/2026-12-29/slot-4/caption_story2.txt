@@ -1,7 +1,7 @@
-Weiß deine Führungskraft, welche Aufgaben du mit KI machst?
+Womit arbeitest du im Job?
 
-J = ja, sie weiß es. N = nein, ich sage nichts.
+A = kostenloses Fenster, privat angemeldet. B = bezahlte Lizenz von der Firma.
 
-Antworte auf diese Story mit J oder N. Beides ist eine Entscheidung — nur eine davon steht später in deiner Beurteilung.
+Antworte auf diese Story mit A oder B. In jedem zweiten Betrieb gibt es B gar nicht — über das Ergebnis entscheidet trotzdem der Mensch davor.
 
 #kiimjob #15minutenvorsprung

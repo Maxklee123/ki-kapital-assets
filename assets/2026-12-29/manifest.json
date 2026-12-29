@@ -1,0 +1,74 @@
+{
+ "1": {
+  "time": "09:00",
+  "format": "Story",
+  "files": [
+   "story1.jpg",
+   "caption_story1.txt"
+  ],
+  "caption": "caption_story1.txt",
+  "thema": "KI-Kompetenz sichtbar machen - der Leistungs-Beleg vor dem Jahresgespraech",
+  "saeule": "Unersetzbar-Framing (Dienstag)",
+  "caption_chars": 433
+ },
+ "2": {
+  "time": "10:00",
+  "format": "Reel A",
+  "files": [
+   "f1.jpg",
+   "f2.jpg",
+   "f3.jpg",
+   "f4.jpg",
+   "f5.jpg",
+   "f6.jpg",
+   "reel_a.mp4",
+   "caption_reel_a.txt"
+  ],
+  "caption": "caption_reel_a.txt",
+  "thema": "KI-Kompetenz sichtbar machen - der Leistungs-Beleg vor dem Jahresgespraech",
+  "saeule": "Unersetzbar-Framing (Dienstag)",
+  "caption_chars": 1207
+ },
+ "3": {
+  "time": "14:00",
+  "format": "Reel B",
+  "files": [
+   "f1.jpg",
+   "f2.jpg",
+   "f3.jpg",
+   "f4.jpg",
+   "f5.jpg",
+   "f6.jpg",
+   "reel_b.mp4",
+   "caption_reel_b.txt"
+  ],
+  "caption": "caption_reel_b.txt",
+  "thema": "KI-Kompetenz sichtbar machen - der Leistungs-Beleg vor dem Jahresgespraech",
+  "saeule": "Unersetzbar-Framing (Dienstag)",
+  "caption_chars": 1519
+ },
+ "4": {
+  "time": "15:00",
+  "format": "Story",
+  "files": [
+   "story2.jpg",
+   "caption_story2.txt"
+  ],
+  "caption": "caption_story2.txt",
+  "thema": "KI-Kompetenz sichtbar machen - der Leistungs-Beleg vor dem Jahresgespraech",
+  "saeule": "Unersetzbar-Framing (Dienstag)",
+  "caption_chars": 261
+ },
+ "5": {
+  "time": "20:00",
+  "format": "Story",
+  "files": [
+   "story3.jpg",
+   "caption_story3.txt"
+  ],
+  "caption": "caption_story3.txt",
+  "thema": "KI-Kompetenz sichtbar machen - der Leistungs-Beleg vor dem Jahresgespraech",
+  "saeule": "Unersetzbar-Framing (Dienstag)",
+  "caption_chars": 450
+ }
+}

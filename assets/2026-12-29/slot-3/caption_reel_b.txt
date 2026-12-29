@@ -1,21 +1,23 @@
-Öffne das am Abend vor deinem nächsten Jahresgespräch — dann brauchst du genau diese vier Zeilen.
+Öffne das am Montagmorgen um 9 — dann steht das leere Fenster vor dir und du brauchst genau diese vier Zeilen.
 
-Du hast dieses Jahr Stunden mit KI gespart. Belegen kannst du davon keine einzige.
+Du benutzt dasselbe Fenster wie alle im Büro. Deine Ergebnisse sehen deshalb auch so aus wie die von allen.
 
-Im Gespräch zählt nicht, was du benutzt hast, sondern was dabei herausgekommen ist. Genau da bricht es ab: 31 Prozent würden KI-Kompetenz im Gehaltsgespräch anführen, 9 Prozent haben ein KI-Ergebnis tatsächlich dafür eingesetzt.
+Das liegt nicht am Abo: Die Hälfte der KI-nutzenden Unternehmen arbeitet ausschließlich mit kostenlosen Tools. Der Unterschied entsteht nicht in der Lizenz, sondern in den ersten vier Zeilen, die du eintippst.
 
-Die vier Zeilen, die aus Werkzeug-Erzählung einen Beleg machen:
+Der kostenlose Chat weiß nichts über dein Haus. Also gibst du ihm Rolle, Maßstab, Abnahme und Lücke mit — jedes Mal dieselben vier Zeilen:
 
-1. Rohliste übersetzen: „Hier sind zehn Aufgaben, die ich dieses Jahr mit KI erledigt habe. Mach aus jeder einen Ergebnissatz: was kam heraus, für wen, in welchem Umfang. Nenn das Werkzeug nicht."
+1. Rolle und Lage: „Du schreibst für [meine Rolle] in [Branche]. Leser ist [wer]. Ton sachlich, keine Floskeln, keine Superlative."
 
-2. Zahl erzwingen: „Ergänze je Satz eine überprüfbare Größe — Stück, Stunden, Termine, Fehlerquote. Wo nichts belegbar ist, schreib ‚keine Zahl' statt zu schätzen."
+2. Maßstab beilegen: „Hier ist ein früherer Text von mir. Nimm ihn als Maßstab für Ton und Länge und nenne drei Stellen, an denen du bewusst davon abweichst."
 
-3. Auf drei kürzen: „Wähle die drei Sätze, die meine Führungskraft ohne Rückfrage versteht, und begründe die Auswahl in je einem Satz."
+3. Abnahme vorgeben: „Liefere zwei Varianten, je höchstens 120 Wörter. Markiere jede Annahme, die du triffst, mit eckigen Klammern."
 
-4. Rückfrage proben: „Stell mir zu jedem der drei Sätze die härteste Rückfrage, die kommen kann." Die Antwort hast du dann vorher, nicht im Raum.
+4. Lücke abfragen: „Nenn mir, was du nicht wissen kannst und was ich vor dem Versand prüfen muss."
 
-Aufwand: einmal fünfzehn Minuten. Ergebnis: drei Sätze, die jemand anders wiederholen kann, wenn über dich gesprochen wird und du nicht dabei bist.
+Die vier Zeilen schreibst du einmal, speicherst sie als Notiz und kopierst sie vor jede Aufgabe. Aufwand beim ersten Mal: 15 Minuten. Danach 10 Sekunden.
 
-Quelle: HRworks GmbH, „KI-Arbeitsreport 2026", Online-Befragung durch Bilendi, August 2026, 1.750 Beschäftigte in Deutschland, davon 1.040 mit beruflicher KI-Nutzung; veröffentlicht am 17.11.2026.
+Und der Teil, der im Büro auffällt: Deine Entwürfe kommen fertig an, nicht glattgebügelt — mit markierten Annahmen und einer Liste dessen, was noch zu prüfen ist.
 
-#kiimjob #jahresgespraech #15minutenvorsprung
+Quelle: Engels / Scheufen / Schmitz, IW-Kurzbericht Nr. 86/2026, Institut der deutschen Wirtschaft Köln; IW-Zukunftspanel Welle 54, 1.141 Unternehmen, Befragung Juni bis August 2026, veröffentlicht am 01.12.2026.
+
+#kiimjob #promptvorlage #15minutenvorsprung

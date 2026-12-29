@@ -1,17 +1,17 @@
-Du arbeitest längst mit KI. In deiner Leistungsbeurteilung steht davon kein einziger Satz.
+Du wartest auf das KI-Werkzeug, das deine Firma kauft. In jedem zweiten Betrieb kommt es nicht.
 
-Das ist kein Versäumnis deiner Führungskraft. Es ist eine Lücke, die beide Seiten offen lassen.
+Das Institut der deutschen Wirtschaft hat im Sommer 1.141 Unternehmen aus Industrie und industrienahen Diensten befragt. 61 Prozent setzen KI ein — und von diesen arbeitet die Hälfte ausschließlich mit kostenlosen Tools. Bei kleinen Betrieben sind es 52 Prozent, bei großen 17,5.
 
-Der KI-Arbeitsreport 2026 hat 1.750 Beschäftigte in Deutschland befragt; ausgewertet wurden die 1.040, die KI beruflich nutzen. 73 Prozent nennen KI-Kompetenz eine berufliche Fähigkeit. 59 Prozent wollen, dass gute KI-Kenntnisse in die Leistungsbeurteilung einfließen.
+Das heißt für dich: Die Oberfläche ist bei den meisten dieselbe. Kein Firmenabo, keine Sonderfunktion, keine Schulung. Dasselbe leere Fenster wie bei deinen Kollegen.
 
-Anführen würden sie 31 Prozent im Gehaltsgespräch. Tatsächlich getan hat es 9 Prozent.
+Wer also darauf wartet, dass oben etwas eingekauft wird, wartet in der Hälfte der Fälle auf nichts — und übersieht, dass der Unterschied ohnehin woanders entsteht. Nicht in der Lizenz. In dem, was jemand hineinschreibt.
 
-Zwischen Können und Anerkennung liegt also kein Kurs, kein Zertifikat und kein zweites Werkzeug. Dazwischen liegt ein Satz, den fast niemand ausspricht — und solange er fehlt, wirst du an der Arbeit gemessen, die man sieht.
+Unersetzbar macht dich nicht das Werkzeug deiner Firma. Sondern das Ergebnis, das du aus demselben Fenster holst wie alle anderen.
 
-Wer KI-Kompetenz im Job sichtbar macht, wird nicht lauter. Nur schwerer zu ersetzen.
+Um 14 Uhr zeige ich die vier Zeilen, mit denen das geht.
 
 Folge für einen Workflow pro Tag.
 
-Quelle: HRworks GmbH, „KI-Arbeitsreport 2026", standardisierte Online-Befragung durch das Marktforschungsinstitut Bilendi, August 2026, 1.750 Beschäftigte in Deutschland zwischen 18 und 65 Jahren, davon 1.040 mit beruflicher KI-Nutzung; veröffentlicht am 17.11.2026.
+Quelle: Barbara Engels, Marc Scheufen, Edgar Schmitz, „KI in Unternehmen: breit genutzt, aber oft nur mit Gratis-Tools", IW-Kurzbericht Nr. 86/2026, Institut der deutschen Wirtschaft Köln; IW-Zukunftspanel Welle 54, 1.141 Unternehmen, Befragung Juni bis August 2026, veröffentlicht am 01.12.2026.
 
-#kiimjob #jahresgespraech #15minutenvorsprung
+#kiimjob #promptvorlage #15minutenvorsprung

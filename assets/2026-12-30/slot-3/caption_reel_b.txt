@@ -1,0 +1,23 @@
+Öffne das am Montag um 9 — dann liegen die Exporte vor dir und du brauchst genau diese vier Zeilen.
+
+Du räumst auf, bevor du fragst. Genau das ist der Schritt, den du abgeben kannst.
+
+Jeder fünfte Beschäftigte verliert mehr als 7 Stunden pro Woche mit Verschieben und Umformatieren zwischen Systemen. In Deutschland sind es 22 Prozent. Der Grund ist fast nie fehlende Technik, sondern dass niemand dem Werkzeug sagt, wie das Ergebnis aussehen soll.
+
+Also kippst du alles roh rein und gibst die Zielstruktur vor — vier Zeilen, jedes Mal dieselben:
+
+1. "Hier sind drei Exporte aus verschiedenen Systemen, unverändert eingefügt. Ändere nichts, ohne es zu melden."
+
+2. "Bau daraus eine Tabelle mit diesen Spalten: [deine Spalten]. Datum als TT.MM.JJJJ, Beträge in Euro mit zwei Stellen."
+
+3. "Wo zwei Quellen sich widersprechen: zeig beide Werte nebeneinander und markiere sie. Nicht raten, nicht glätten."
+
+4. "Gib mir am Ende eine Prüfliste: was du zusammengeführt hast, was fehlt, was ich gegenlesen muss."
+
+Zeile 3 ist die wichtige. Ohne sie bekommst du eine Tabelle, die sauber aussieht und an zwei Stellen geraten ist.
+
+Aufwand beim ersten Mal: 15 Minuten. Danach kopierst du die vier Zeilen vor jeden Abschluss.
+
+Quelle: Harris Poll im Auftrag von Workday, „The Copy/Paste Economy“, 6.100 Beschäftigte aus Finanzen, HR, IT und Operations (davon 200 aus Deutschland), Befragung 2. bis 24. März 2026. Die Stichprobe umfasst nur KI-Nutzende in Organisationen ab 500 Mitarbeitenden.
+
+#kiimjob #promptvorlage #15minutenvorsprung

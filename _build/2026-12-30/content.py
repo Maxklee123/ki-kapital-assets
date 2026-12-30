@@ -64,9 +64,9 @@ STORY1 = {"kicker":"STUDIE \u00b7 "+DATUM_DE,"title":"*7 STUNDEN* PRO WOCHE",
 STORY2 = {"kicker":"KURZE FRAGE","title":"WIE VIEL GEHT *BEI DIR* DRAUF?",
           "sub":"A = unter 2 Stunden.  B = mehr als 5.","src":"",
           "foot":"ANTWORTE MIT A ODER B \u2192"}
-STORY3 = {"kicker":"PROMPT-VORLAGE","title":"SCHREIB MIR *SORTIEREN*",
+STORY3 = {"kicker":"PROMPT-VORLAGE","title":"SCHREIB MIR *ABGLEICH*",
           "sub":"Die 4 Zeilen kommen in die DM.","src":"",
-          "foot":"DM \u00b7 STICHWORT SORTIEREN \u2192"}
+          "foot":"DM \u00b7 STICHWORT ABGLEICH \u2192"}
 
 CAP_STORY1 = f"""7 Stunden pro Woche.
 
@@ -128,12 +128,12 @@ Antworte auf diese Story mit A oder B. Im Schnitt verliert jeder f\u00fcnfte Bes
 
 {HASHTAGS_STORY}"""
 
-CAP_STORY3 = f"""Schreib mir SORTIEREN und du bekommst die vier Zeilen in die DM.
+CAP_STORY3 = f"""Schreib mir ABGLEICH und du bekommst die vier Zeilen in die DM.
 
-Sie zwingen drei Exporte aus verschiedenen Systemen in eine saubere Tabelle: roh \u00fcbergeben, Zielstruktur ansagen, Widerspr\u00fcche markieren lassen, Pr\u00fcfliste anfordern.
+Sie zwingen drei Exporte aus verschiedenen Systemen in eine saubere Tabelle: roh \u00fcbergeben, Zielstruktur ansagen, Widerspr\u00fcche markieren lassen statt still gl\u00e4tten, Pr\u00fcfliste anfordern.
 
 Jeder f\u00fcnfte Besch\u00e4ftigte verliert \u00fcber 7 Stunden pro Woche mit genau dieser Handarbeit.
 
-Schreib SORTIEREN.
+Schreib ABGLEICH.
 
 {HASHTAGS_STORY}"""

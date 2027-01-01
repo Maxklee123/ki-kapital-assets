@@ -1,0 +1,23 @@
+Öffne das am Montag, 4. Januar um 9 Uhr, bevor du die Aufgabe zum ersten Mal in diesem Jahr erklärst — dann brauchst du genau diese vier Zeilen.
+
+Du erklärst der KI jedes Mal von vorn, was die Aufgabe ist. Einem neuen Kollegen würdest du es genau einmal erklären. Der Unterschied: Der Kollege lernt dazu, dein Chatfenster nicht.
+
+Was am schwersten rüberkommt, ist dabei nicht die Anweisung. 55 Prozent der Befragten nennen den Hintergrund — warum etwas wichtig ist und was schon versucht wurde. Dahinter: 40 Prozent die hausinternen Regeln, 35 Prozent die Ausnahmen.
+
+Und genau diese drei Dinge ändern sich fast nie. Sie gehören deshalb in einen Textbaustein, nicht in eine Erzählung.
+
+Die Übergabe-Karte, vier Schritte:
+
+1. Bedarf abfragen: „[Aufgabe] kommt bei mir jede Woche wieder. Welche Angaben brauchst du, um sie ohne Rückfrage richtig zu machen?“
+
+2. Hintergrund nachliefern: „Wofür das Ergebnis gebraucht wird, wer es liest, was letztes Mal falsch war: [...]. Was lernst du daraus über meinen Maßstab?“
+
+3. Regeln festschreiben: „Feste Regeln: [...]. Drei Fälle, in denen es anders läuft: [...]. Mach daraus eine Prüfliste für jedes Mal.“
+
+4. Karte erzeugen: „Fasse alles zu einem Auftragstext zusammen, über den ich nächstes Mal nur die neuen Daten setze. Höchstens 15 Zeilen.“
+
+Schritt 2 ist der wichtige. Ohne ihn bekommst du etwas, das formal richtig ist und trotzdem am Zweck vorbeigeht — und schreibst es wieder selbst.
+
+Quelle: Supercut, „Briefing AI Agents“, Presseerklärung vom 17.11.2026. 547 berufstätige Erwachsene in den USA und Großbritannien, die KI-Agenten im Job nutzen, Erhebung 21.10. bis 02.11.2026. Am schwersten übertragbar: Hintergrundwissen 55 %, Regeln 40 %, Ausnahmen 35 %. Vom Anbieter finanziert, Selbstauskunft — die Größenordnung ist übertragbar, die Prozentwerte nicht.
+
+#kiimjob #prompt #15minutenvorsprung

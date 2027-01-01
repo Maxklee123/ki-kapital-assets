@@ -1,0 +1,19 @@
+Du hast letzten Monat etwas selbst gemacht, weil Erklären länger gedauert hätte als Tun. Das ist gemessen worden.
+
+Befragt wurden 547 Berufstätige, die KI-Agenten in ihren Arbeitswerkzeugen nutzen — danach, wie sie Aufgaben übergeben. Nicht danach, was sie von KI halten.
+
+72 Prozent haben im zurückliegenden Monat mindestens eine Aufgabe doch selbst erledigt. 44 Prozent brauchen für einen neuen Auftrag fünf Minuten oder mehr.
+
+Der Teil, der überrascht: 47 Prozent brauchen fürs Prüfen des Ergebnisses inzwischen weniger Zeit als am Anfang — aber 45 Prozent fürs Erklären mehr. Zusammen gehen 12 von 40 Wochenstunden dafür drauf.
+
+Der Engpass ist also gewandert: weg vom Ergebnis, hin zur Übergabe. Die meisten arbeiten noch am alten.
+
+Was das heißt: Wer KI schneller machen will, muss nicht besser prüfen lernen, sondern einmal sauber übergeben.
+
+Um 14 Uhr kommen die 15 Minuten dafür.
+
+Quelle: Supercut, „Briefing AI Agents: We show people, we tell agents“, Presseerklärung über Business Wire vom 17.11.2026. Befragt wurden 547 berufstätige Erwachsene in den USA und Großbritannien, die KI-Agenten in ihren Arbeitswerkzeugen nutzen; Erhebung vom 21.10. bis 02.11.2026. Werte: 72 % haben im zurückliegenden Monat eine Aufgabe selbst erledigt, statt sie zu übergeben; 44 % brauchen fünf Minuten oder mehr je neuem Auftrag; Median 12 von 40 Wochenstunden für Briefen und Prüfen; am schwersten übertragbar: Hintergrundwissen 55 %, Regeln 40 %, Ausnahmen 35 %.
+
+Einordnung: Die Studie wurde von Supercut finanziert — einem Anbieter von Bildschirm-Aufnahmen für Arbeitskommunikation — und kommt zu dem Schluss, dass Zeigen besser wirkt als Tippen, also zum eigenen Produkt. Die Zahlen beruhen auf Selbstauskunft in KI-moderierten Interviews, nicht auf Messung; die 12 Stunden sind ein Median aus Schätzungen. Befragt wurden 547 Personen in den USA und Großbritannien, und ausschließlich solche, die bereits KI-Agenten in ihren Arbeitswerkzeugen einsetzen — keine deutschen Angestellten und keine normalen Chat-Nutzer. Die Größenordnung ist übertragbar, die Prozentwerte sind es nicht.
+
+#kiimjob #produktivitaet #15minutenvorsprung

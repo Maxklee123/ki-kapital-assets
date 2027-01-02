@@ -1,106 +1,114 @@
 # -*- coding: utf-8 -*-
-# Tagesausgabe 2026-11-22 (Sonntag) - Saeule: AENGSTE ENTKRAEFTEN
-# Quelle: Federal Reserve Bank of Boston, CPP 26-8, 02.09.2026 (Primaer-PDF
-# cpp2608.pdf im Wortlaut geprueft). 21,2 / 6,1 / 6,4 % sind MODELLWERTE aus
-# einer Regression mit Kontrollvariablen, keine ausgezaehlten Anteile.
-# Nicht wiederholt: IAB +1 %/-3 % (lief am 15.11. in derselben Saeule),
-# TU Darmstadt (11.11.), BCG (06.11., anderes Haus als die Boston Fed),
-# Goldman Sachs (19.11.), Adecco (20.11.), PwC/HR Works (21.11.).
-# Workflow-Abgrenzung: KEIN Aufgaben-Audit (11./15.11.) - heute wird nichts
-# sortiert und nichts geschaetzt, sondern EINE Aufgabe EINMAL durchlaufen
-# und dabei gemessen, Pruefzeit eingerechnet.
+# Tagesausgabe 2027-01-02 (Samstag) - Saeule: UNERSETZBAR-FRAMING
+# Quelle: Gallup / Lumina Foundation, "AI Is Changing Hiring, but Human Skills
+# Still Valued Most", 02.12.2026 (news.gallup.com/poll/716915). 2.500 US-
+# Personalentscheider, Weberhebung 05.-18.08.2026, Opt-in-Panel (TestSet),
+# ohne Quoten, ungewichtet, KEINE Fehlermarge. Rangfolge "sehr wichtig" bei
+# einer Einstiegsbesetzung: Kommunikation 83, sachlicher Austausch 69,
+# kritisches Denken 68, Anpassungsfaehigkeit 65, Fachwissen 54,
+# Zusammenarbeit 53, Datenkompetenz 41, KI-Werkzeuge nutzen 30 (Platz 8/8).
+# 48 % finden kritisches Denken schwer/sehr schwer (40 + 8). 68 % sagen, KI
+# habe die gesuchten Faehigkeiten veraendert (26 "viel" + 42 "etwas").
+# Abgrenzung zu den letzten Tagen: KEINE Uebergabe-/Briefing-Karte (01.01.,
+# Supercut), kein Gehalts-/Stellenanzeigen-Winkel (22.12., PwC), kein
+# Verheimlichen-Winkel (26.12.), kein Skill-Erosion-Winkel (27.12.).
+# Heute geht es nicht darum, die KI besser zu briefen, sondern darum, ihr
+# Ergebnis verteidigen zu koennen - Gegenrede statt Auftrag.
 
-NB = " "
+NB = "\u00a0"
 
-SRC_FED = ("Federal Reserve Bank of Boston, Current Policy Perspectives 26-8, "
-           "02.09.2026 · Panel rund 1.300 US-Haushalte, Welle Dez. 2025")
-SRC_FED2 = ("US-Befragung, nicht Deutschland · Selbsteinschätzung, nicht "
-            "gemessen · Schätzwerte aus einem Modell, kein ausgezählter Anteil")
+SRC_G = ("Gallup / Lumina Foundation, 02.12.2026 \u00b7 2.500 US-Personal"
+         "entscheider, Erhebung 05.\u201318.08.2026")
+SRC_G2 = ("US-Befragung, nicht Deutschland \u00b7 Einstiegsstellen, nicht "
+          "Mitte der Laufbahn \u00b7 Opt-in-Panel, ungewichtet, ohne Fehlermarge")
 
 STORY_1 = [
-    {"k": "kicker", "t": "SONNTAG · 09 UHR"},
-    {"k": "num", "t": "60" + NB + "%", "s": 195, "c": (77, 212, 200)},
-    {"k": "numsub", "t": "erwarten KI-bedingten Stellenabbau – in ihrer Branche.", "s": 50},
-    {"k": "body", "t": "Um den eigenen Job fürchtet gut ein Zehntel. Die Angst ist also groß für alle anderen und klein für einen selbst. Es gibt eine dritte Zahl, und die zeigt, wo sie wirklich sitzt."},
-    {"k": "src", "t": SRC_FED},
+    {"k": "kicker", "t": "SAMSTAG \u00b7 09 UHR"},
+    {"k": "num", "t": "30" + NB + "%", "s": 195, "c": (77, 212, 200)},
+    {"k": "numsub", "t": "halten \u201eKI-Werkzeuge nutzen\u201c f\u00fcr sehr wichtig bei einer Neueinstellung.", "s": 46},
+    {"k": "body", "t": "Acht F\u00e4higkeiten standen zur Wahl. Diese landete auf Platz acht. Was auf Platz eins steht, hat mit Technik nichts zu tun \u2013 und ist die eigentlich gute Nachricht f\u00fcr dich."},
+    {"k": "src", "t": SRC_G},
     {"k": "gap", "s": 12},
-    {"k": "cta", "t": "Um 10 Uhr steht die dritte Zahl"},
+    {"k": "cta", "t": "Um 10 Uhr steht die ganze Reihenfolge"},
 ]
 
 REEL_A = [
-    [{"k": "kicker", "t": "SONNTAG"},
-     {"k": "big", "t": "Du denkst, die Angst vor KI wird kleiner, wenn du Abstand hältst.", "s": 84}],
-    [{"k": "kicker", "t": "SIE IST ABER WOANDERS"},
-     {"k": "big", "t": "Am größten ist sie bei denen, die KI längst benutzen.", "s": 86}],
-    [{"k": "kicker", "t": "GESCHÄTZT"},
-     {"k": "num", "t": "21,2" + NB + "%", "s": 150},
-     {"k": "numsub", "t": "Jobsorge bei denen, die KI nutzen – und keinen Gewinn davon merken.", "s": 46},
-     {"k": "body", "t": "Die US-Notenbank Boston hat Beschäftigte mit KI-Berührung danach sortiert, ob sie sich damit produktiver fühlen. Die Mitte fürchtet am meisten."},
-     {"k": "src", "t": SRC_FED}],
-    [{"k": "kicker", "t": "UND AM ANDEREN ENDE"},
-     {"k": "num", "t": "6,1" + NB + "%", "s": 150, "c": (77, 212, 200)},
-     {"k": "numsub", "t": "Jobsorge bei denen, die den Gewinn klar spüren.", "s": 48},
-     {"k": "body", "t": "Nicht Abstand zur KI senkt die Angst. Ein Gewinn, den du benennen kannst, senkt sie – dreimal so stark wie gar nichts zu merken."},
-     {"k": "src", "t": SRC_FED}],
+    [{"k": "kicker", "t": "SAMSTAG"},
+     {"k": "big", "t": "Du lernst KI, damit dich niemand ersetzen kann.", "s": 92}],
+    [{"k": "kicker", "t": "ARBEITGEBER SORTIEREN ANDERS"},
+     {"k": "big", "t": "Von acht F\u00e4higkeiten steht genau die auf dem letzten Platz.", "s": 84}],
+    [{"k": "kicker", "t": "GEMESSEN"},
+     {"k": "num", "t": "30" + NB + "%", "s": 150},
+     {"k": "numsub", "t": "halten \u201eKI-Werkzeuge nutzen\u201c f\u00fcr sehr wichtig \u2013 Platz 8 von 8.", "s": 44},
+     {"k": "body", "t": "Gallup hat 2.500 Personalentscheider acht F\u00e4higkeiten bewerten lassen. Das Bedienen der Werkzeuge kam zuletzt."},
+     {"k": "src", "t": SRC_G}],
+    [{"k": "kicker", "t": "UND GANZ OBEN"},
+     {"k": "calc", "t": [["Kommunikation", "83" + NB + "%", (77, 212, 200)],
+                         ["Sachlicher Austausch", "69" + NB + "%", None],
+                         ["Kritisches Denken", "68" + NB + "%", None],
+                         ["Anpassungsf\u00e4higkeit", "65" + NB + "%", None]], "s": 50},
+     {"k": "body", "t": "Kritisches Denken ist zugleich das, was am schwersten zu finden ist: 48 % sagen schwer bis sehr schwer.", "s": 42},
+     {"k": "src", "t": SRC_G}],
     [{"k": "kicker", "t": "EHRLICH DAZU"},
-     {"k": "big", "t": "Das sind US-Daten und Schätzwerte aus einem Modell.", "s": 76},
-     {"k": "body", "t": "Nicht Deutschland, nicht ausgezählt, sondern aus einer Regression mit Kontrollvariablen. Alles Selbsteinschätzung, nichts nachgemessen. Und es ist ein Zusammenhang, keine Ursache: wer sicher im Job sitzt, erlebt KI vielleicht ohnehin gelassener.", "s": 40},
-     {"k": "src", "t": SRC_FED2}],
+     {"k": "big", "t": "Das sind US-Daten \u2013 und es geht um Einstiegsstellen.", "s": 76},
+     {"k": "body", "t": "Nicht Deutschland, nicht die Mitte der Laufbahn. Das Panel ist selbst gew\u00e4hlt, ungewichtet, ohne Fehlermarge. Und gefragt wurde, was Arbeitgeber sagen, nicht was sie tats\u00e4chlich bef\u00f6rdern.", "s": 40},
+     {"k": "src", "t": SRC_G2}],
     [{"k": "kicker", "t": "MEINE EINORDNUNG"},
-     {"k": "big", "t": "Gegen das Gefühl hilft kein Argument. Eine Zahl hilft.", "s": 80},
+     {"k": "big", "t": "Das Werkzeug wird vorausgesetzt. Gebraucht wird, wer das Ergebnis verantwortet.", "s": 70},
      {"k": "gap", "s": 14},
-     {"k": "cta", "t": "Folgen für einen Workflow pro Tag"}],
+     {"k": "cta", "t": "Folgen f\u00fcr einen Workflow pro Tag"}],
 ]
 
 REEL_B = [
-    [{"k": "kicker", "t": "SONNTAG · 14 UHR"},
-     {"k": "big", "t": "Du benutzt KI jede Woche – und könntest nicht sagen, was sie dir bringt.", "s": 80}],
-    [{"k": "kicker", "t": "GENAU DA SITZT ES"},
-     {"k": "big", "t": "Nicht bei denen, die es gar nicht tun. Bei dir.", "s": 88}],
-    [{"k": "kicker", "t": "GESCHÄTZT"},
-     {"k": "num", "t": "21,2" + NB + "%", "s": 150},
-     {"k": "numsub", "t": "Jobsorge in der Mitte – KI im Einsatz, Gewinn nicht spürbar.", "s": 48},
-     {"k": "body", "t": "Bei denen, die den Gewinn klar spüren, sind es 6,1 %. Der Unterschied ist kein weiteres Werkzeug. Es ist eine Zahl, die du hast oder nicht."},
-     {"k": "src", "t": SRC_FED}],
+    [{"k": "kicker", "t": "SAMSTAG \u00b7 14 UHR"},
+     {"k": "big", "t": "Du legst ein KI-Ergebnis vor \u2013 und kippst bei der ersten R\u00fcckfrage.", "s": 80}],
+    [{"k": "kicker", "t": "GENAU DAS SIEHT DEIN CHEF"},
+     {"k": "big", "t": "Nicht, womit du es gemacht hast. Ob du daf\u00fcr geradestehst.", "s": 84}],
+    [{"k": "kicker", "t": "GEMESSEN"},
+     {"k": "num", "t": "48" + NB + "%", "s": 150},
+     {"k": "numsub", "t": "finden kritisches Denken schwer bis sehr schwer zu besetzen.", "s": 46},
+     {"k": "body", "t": "\u201eKI-Werkzeuge nutzen\u201c steht dagegen auf Platz 8 von 8 (30 %). Bedienen ist kein Vorsprung mehr. Begr\u00fcnden ist einer."},
+     {"k": "src", "t": SRC_G}],
     [{"k": "kicker", "t": "DIE MECHANIK"},
-     {"k": "big", "t": "Nimm EINE Aufgabe und miss sie ein einziges Mal sauber.", "s": 80},
-     {"k": "body", "t": "Nicht schätzen, nicht sortieren, nicht planen. Einmal durchlaufen, mitstoppen – und die Prüfzeit ehrlich dazurechnen."}],
-    [{"k": "kicker", "t": "DIE VIER ZEILEN"},
+     {"k": "big", "t": "Lass die KI gegen ihr eigenes Ergebnis antreten \u2013 bevor es jemand anderes tut.", "s": 72},
+     {"k": "body", "t": "Du pr\u00fcfst nicht, ob es sch\u00f6n klingt. Du holst dir die Einw\u00e4nde, die in der Besprechung kommen, vorher ins Chatfenster."}],
+    [{"k": "kicker", "t": "DIE VIER PROMPTS"},
      {"k": "steps", "t": [
-         "§1 Diese Aufgabe mache ich jede Woche:",
-         "   [beschreiben]. Ohne KI brauche ich",
-         "   dafür etwa [Minuten].",
-         "§2 Geh sie jetzt mit mir Schritt für",
-         "   Schritt durch und markiere, was am",
-         "   Ende noch offen bleibt.",
-         "§3 Rechne ehrlich: welche Minuten sind",
-         "   weg – und welche kommen fürs Prüfen",
-         "   und Nacharbeiten dazu?",
-         "§4 Schreib das Ergebnis als einen Satz",
-         "   mit genau einer Zahl.",
+         "\u00a71 Annahmen: \u201eAuf welchen drei",
+         "   Annahmen steht dieses Ergebnis?\u201c",
+         "\u00a72 Gegenrede: \u201eArgumentiere gegen",
+         "   dein Ergebnis. Die drei st\u00e4rksten",
+         "   Einw\u00e4nde aus meiner Besprechung.\u201c",
+         "\u00a73 Pr\u00fcfliste: \u201eWelche davon kann ich",
+         "   mit Daten entkr\u00e4ften, welche",
+         "   nicht? Was muss ich nachsehen?\u201c",
+         "\u00a74 \u00dcbergabe: \u201eF\u00fcnf S\u00e4tze, die ich",
+         "   selbst sage: Ergebnis, Annahme,",
+         "   Einwand, meine Antwort, offene",
+         "   Frage.\u201c",
      ], "s": 31},
-     {"k": "body", "t": "Zeile 3 ist der Kern. Ein Gewinn, der die Prüfzeit nicht mitrechnet, ist keiner – und genau das hält die Unsicherheit am Leben.", "s": 34}],
+     {"k": "body", "t": "Prompt 2 ist der Kern. Ohne ihn pr\u00fcfst du nur, ob dir das Ergebnis gef\u00e4llt \u2013 und das tut es immer.", "s": 34}],
     [{"k": "kicker", "t": "MEINE EINORDNUNG"},
-     {"k": "big", "t": "Einen Satz mit einer Zahl kann dir niemand wegdiskutieren. Auch du dir selbst nicht.", "s": 66},
+     {"k": "big", "t": "Wer den st\u00e4rksten Einwand schon kennt, wird nicht gepr\u00fcft. Der wird gefragt.", "s": 66},
      {"k": "gap", "s": 10},
-     {"k": "save", "t": "Sicher dir das für Montag, 9 Uhr – wenn die erste Aufgabe wieder da ist", "lab": "Lesezeichen", "s": 34}],
+     {"k": "save", "t": "Sicher dir das f\u00fcr Montag, 9 Uhr \u2013 vor der ersten Vorlage des Jahres", "lab": "Lesezeichen", "s": 34}],
 ]
 
 STORY_2 = [
     {"k": "kicker", "t": "KURZE FRAGE"},
-    {"k": "big", "t": "Wo stehst du gerade mit KI im Job?", "s": 84},
+    {"k": "big", "t": "Was machst du mit einem KI-Ergebnis, bevor du es weitergibst?", "s": 80},
     {"k": "gap", "s": 18},
-    {"k": "rows", "t": ["Ich nutze sie – und merke den Gewinn",
-                        "Ich nutze sie – und merke nichts",
-                        "Ich nutze sie kaum"], "s": 36},
+    {"k": "rows", "t": ["Lesen und abschicken",
+                        "\u00dcberfliegen und korrigieren",
+                        "Gegenrede erzwingen, dann abschicken"], "s": 34},
     {"k": "gap", "s": 10},
     {"k": "cta", "t": "Antworte mit 1, 2 oder 3"},
 ]
 
 STORY_3 = [
-    {"k": "kicker", "t": "SONNTAGABEND"},
-    {"k": "big", "t": "Die Stoppuhr-Probe als fertige Vorlage.", "s": 84},
-    {"k": "body", "t": "Vier Zeilen, mit denen du an einer einzigen Aufgabe misst, was KI dir wirklich bringt – die Prüfzeit ehrlich eingerechnet."},
+    {"k": "kicker", "t": "SAMSTAGABEND"},
+    {"k": "big", "t": "Die Gegenrede-Karte als fertige Vorlage.", "s": 84},
+    {"k": "body", "t": "Vier Prompts, nach denen du ein KI-Ergebnis vorlegst und jede R\u00fcckfrage beantwortest \u2013 auch die, an die du selbst nicht gedacht h\u00e4ttest."},
     {"k": "gap", "s": 16},
-    {"k": "cta", "t": "Schreib mir STOPPUHR als DM"},
+    {"k": "cta", "t": "Schreib mir GEGENREDE als DM"},
 ]

@@ -6,11 +6,11 @@ Arbeitgeber bewerten „KI-Werkzeuge nutzen“ auf Platz acht von acht (30 %). K
 
 Die Gegenrede-Karte, vier Prompts:
 
-1. Annahmen: „Auf welchen drei Annahmen steht dieses Ergebnis? Benenne sie einzeln.“
+1. Annahmen offenlegen: „Auf welchen drei Annahmen steht dieses Ergebnis? Benenne sie einzeln.“
 
-2. Gegenrede: „Argumentiere jetzt gegen dein eigenes Ergebnis. Die drei stärksten Einwände, die in meiner Besprechung kommen.“
+2. Gegenrede erzwingen: „Argumentiere jetzt gegen dein eigenes Ergebnis. Die drei stärksten Einwände, die in meiner Besprechung kommen.“
 
-3. Prüfliste: „Welche dieser Einwände kann ich mit Daten entkräften, welche nicht? Sag mir, was ich vorher nachsehen muss.“
+3. Prüfliste bauen: „Welche dieser Einwände kann ich mit Daten entkräften, welche nicht? Sag mir, was ich vorher nachsehen muss.“
 
 4. Übergabe: „Fasse es in fünf Sätzen, die ich selbst sage: Ergebnis, Annahme, stärkster Einwand, meine Antwort, offene Frage.“
 
@@ -18,6 +18,6 @@ Prompt 2 ist der Kern. Ohne ihn prüfst du nur, ob dir das Ergebnis gefällt —
 
 Wer den stärksten Einwand schon kennt, wird nicht geprüft. Der wird gefragt.
 
-Quelle: Gallup / Lumina Foundation, „AI Is Changing Hiring, but Human Skills Still Valued Most“, 02.12.2026. 2.500 US-Personalentscheider, Erhebung 05. bis 18.08.2026, Opt-in-Panel, ungewichtet, ohne Fehlermarge. US-Daten und Einstiegsstellen — die Größenordnung ist übertragbar, die Prozentwerte nicht.
+Quelle: Gallup / Lumina Foundation, „AI Is Changing Hiring, but Human Skills Still Valued Most“, 02.12.2026. 2.500 US-Personalentscheider, Erhebung 05. bis 18.08.2026, Opt-in-Panel, ungewichtet, ohne Fehlermarge. US-Daten und Einstiegsstellen — die Rangfolge ist übertragbar, die Prozentwerte nicht.
 
 #kiimjob #prompt #15minutenvorsprung

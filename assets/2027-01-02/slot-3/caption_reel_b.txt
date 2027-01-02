@@ -1,0 +1,23 @@
+Öffne das am Montag, 4. Januar um 9 Uhr, bevor du die erste Vorlage des Jahres abschickst — dann brauchst du genau diese vier Prompts.
+
+Du legst ein KI-Ergebnis vor und kippst bei der ersten Rückfrage. Nicht, weil es falsch war. Weil du nicht sagen konntest, worauf es beruht.
+
+Arbeitgeber bewerten „KI-Werkzeuge nutzen“ auf Platz acht von acht (30 %). Kritisches Denken steht auf Platz drei (68 %) — und 48 Prozent sagen, es sei schwer bis sehr schwer zu besetzen. Bedienen ist kein Vorsprung mehr. Begründen ist einer.
+
+Die Gegenrede-Karte, vier Prompts:
+
+1. Annahmen: „Auf welchen drei Annahmen steht dieses Ergebnis? Benenne sie einzeln.“
+
+2. Gegenrede: „Argumentiere jetzt gegen dein eigenes Ergebnis. Die drei stärksten Einwände, die in meiner Besprechung kommen.“
+
+3. Prüfliste: „Welche dieser Einwände kann ich mit Daten entkräften, welche nicht? Sag mir, was ich vorher nachsehen muss.“
+
+4. Übergabe: „Fasse es in fünf Sätzen, die ich selbst sage: Ergebnis, Annahme, stärkster Einwand, meine Antwort, offene Frage.“
+
+Prompt 2 ist der Kern. Ohne ihn prüfst du nur, ob dir das Ergebnis gefällt — und das tut es immer. Prompt 3 verhindert, dass du die Gegenrede ungeprüft übernimmst.
+
+Wer den stärksten Einwand schon kennt, wird nicht geprüft. Der wird gefragt.
+
+Quelle: Gallup / Lumina Foundation, „AI Is Changing Hiring, but Human Skills Still Valued Most“, 02.12.2026. 2.500 US-Personalentscheider, Erhebung 05. bis 18.08.2026, Opt-in-Panel, ungewichtet, ohne Fehlermarge. US-Daten und Einstiegsstellen — die Größenordnung ist übertragbar, die Prozentwerte nicht.
+
+#kiimjob #prompt #15minutenvorsprung
